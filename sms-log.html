@@ -9,8 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -27,8 +25,8 @@
       <a class="nav-item" href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span></a>
     </nav>
     <div class="scheduler-card">
-      <div class="scheduler-title"><span class="live-dot"></span>Scheduler Running</div>
-      <div class="scheduler-sub">Auto-sends every 30s</div>
+      <div class="scheduler-title"><span class="setup-dot"></span>Setup required</div>
+      <div class="scheduler-sub">SMS provider not configured</div>
     </div>
     <div class="sidebar-user">
       <div class="user-avatar">AD</div>
@@ -40,11 +38,11 @@
     <header class="top-header">
       <div>
         <h1>SMS Log</h1>
-        <p>View all SMS messages sent to patients and caregivers</p>
+        <p>SMS sending is not configured. This page shows message history once a provider is connected.</p>
       </div>
       <div class="header-status">
-        <div class="sms-status"><span class="status-dot"></span><span>Auto-<br>SMS<br><strong>Active</strong></span></div>
-        <div class="next-check"><span class="check-dot"></span><span>Next check in<br><strong>30s</strong></span></div>
+        <div class="sms-status"><span class="status-dot"></span><span>SMS<br><strong>Not configured</strong></span></div>
+        <div class="next-check"><span class="check-dot"></span><span>Scheduler<br><strong>Not connected</strong></span></div>
       </div>
     </header>
 

@@ -9,8 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 </head>
 <body class="dashboard-page">
   <aside class="sidebar">
@@ -27,8 +25,8 @@
       <a class="nav-item" href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span></a>
     </nav>
     <div class="scheduler-card">
-      <div class="scheduler-title"><span class="live-dot"></span>Scheduler Running</div>
-      <div class="scheduler-sub">Auto-sends every 30s</div>
+      <div class="scheduler-title"><span class="setup-dot"></span>Setup required</div>
+      <div class="scheduler-sub">SMS provider not configured</div>
     </div>
     <div class="sidebar-user">
       <div class="user-avatar">AD</div>
@@ -40,11 +38,11 @@
     <header class="top-header">
       <div>
         <h1>Dashboard</h1>
-        <p>System automatically sends SMS at scheduled<br class="desktop-break"> times — no manual action needed</p>
+        <p>Patient records are managed by the CareConnect server. SMS reminders are not configured.</p>
       </div>
       <div class="header-status">
-        <div class="sms-status"><span class="status-dot"></span><span>Auto-<br>SMS<br><strong>Active</strong></span></div>
-        <div class="next-check"><span class="check-dot"></span><span>Next check in<br><strong>30s</strong></span></div>
+        <div class="sms-status"><span class="status-dot"></span><span>SMS<br><strong>Not configured</strong></span></div>
+        <div class="next-check"><span class="check-dot"></span><span>Scheduler<br><strong>Not connected</strong></span></div>
       </div>
     </header>
 
@@ -58,12 +56,12 @@
         <article class="stat-card green">
           <div class="stat-label">ACTIVE<br>SCHEDULES</div>
           <div class="stat-number">0</div>
-          <div class="stat-meta"><i class="fa-regular fa-clock"></i> Auto-<br>sending daily</div>
+          <div class="stat-meta"><i class="fa-regular fa-clock"></i> Configured medication schedules</div>
         </article>
         <article class="stat-card blue">
           <div class="stat-label">CONFIRMED<br>TODAY</div>
           <div class="stat-number">0</div>
-          <div class="stat-meta"><i class="fa-solid fa-circle-check"></i> Out of 0<br>sent</div>
+          <div class="stat-meta"><i class="fa-solid fa-circle-check"></i> Recorded dose events</div>
         </article>
         <article class="stat-card red">
           <div class="stat-label">MISSED<br>TODAY</div>
@@ -76,16 +74,16 @@
         <section class="panel schedule-panel">
           <div class="panel-heading">
             <h2>Today's Schedule</h2>
-            <span class="date-chip">Loading...</span>
+            <span class="date-chip">Medication schedule</span>
           </div>
           <div class="empty-panel">
             <i class="fa-regular fa-calendar"></i>
-            <p>Loading schedules...</p>
+            <p>Loading medication schedules...</p>
           </div>
         </section>
         <section class="panel activity-panel">
           <h2>Recent Activity</h2>
-          <p class="no-activity">Loading activity...</p>
+          <p class="no-activity">Loading recent dose activity...</p>
         </section>
       </div>
     </section>
