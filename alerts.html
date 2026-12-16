@@ -9,8 +9,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
 </head>
 <body class="alerts-page">
   <aside class="sidebar">
@@ -28,7 +26,7 @@
     </nav>
     <div class="scheduler-card">
       <div class="scheduler-title"><span class="setup-dot"></span>Setup required</div>
-      <div class="scheduler-sub">Firebase and SMS are not connected</div>
+      <div class="scheduler-sub">SMS provider not configured</div>
     </div>
     <div class="sidebar-user">
       <div class="user-avatar">AD</div>
@@ -58,8 +56,8 @@
       <section class="alerts-container">
         <div class="alerts-empty">
           <div class="empty-bell"><i class="fa-solid fa-bell"></i></div>
-          <h2>Firebase setup required</h2>
-          <p>Connect Firebase to load alert records.</p>
+          <h2>Loading alerts</h2>
+          <p>Follow-up alerts will appear when missed doses are recorded.</p>
         </div>
       </section>
     </section>
