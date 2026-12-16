@@ -1,6 +1,6 @@
 const express = require('express');
 const pool = require('../db/pool');
-const { requireAuth } = require('../middleware/auth');
+const { requireAuth, requireClinicRole } = require('../middleware/auth');
 
 const router = express.Router();
 router.use(requireAuth);
@@ -28,13 +28,13 @@ const patientSelect = `
 
 router.get('/', async (req, res, next) => {
   try {
-    const result = await pool.query(`${patientSelect} WHERE p.owner_user_id = $1
-      GROUP BY p.id, cg.name ORDER BY p.created_at DESC`, [req.user.id]);
+    const result = await pool.query(`${patientSelect} WHERE p.clinic_id = $1
+      GROUP BY p.id, cg.name ORDER BY p.created_at DESC`, [req.clinic.id]);
     res.json({ patients: result.rows });
   } catch (error) { next(error); }
 });
 
-router.post('/', async (req, res, next) => {
+router.post('/', requireClinicRole('owner', 'admin'), async (req, res, next) => {
   const body = req.body || {};
   const name = typeof body.fullName === 'string' ? body.fullName.trim() : '';
   const age = Number(body.age);
@@ -63,9 +63,9 @@ router.post('/', async (req, res, next) => {
   try {
     await client.query('BEGIN');
     const patientResult = await client.query(
-      `INSERT INTO patients (owner_user_id, full_name, age, phone, preferred_language)
+      `INSERT INTO patients (clinic_id, full_name, age, phone, preferred_language)
        VALUES ($1, $2, $3, $4, $5) RETURNING id`,
-      [req.user.id, name, age, phone, language.slice(0, 12)]
+      [req.clinic.id, name, age, phone, language.slice(0, 12)]
     );
     const patientId = patientResult.rows[0].id;
     await client.query(
@@ -112,8 +112,8 @@ router.get('/:id', async (req, res, next) => {
         (SELECT COUNT(*)::int FROM dose_events d WHERE d.patient_id = p.id
           AND d.scheduled_for >= now() - interval '7 days' AND d.status IN ('taken', 'missed')) AS dose_count,
         (SELECT COUNT(*)::int FROM alerts a WHERE a.patient_id = p.id AND a.status = 'open') AS open_alerts
-       FROM patients p WHERE p.id = $1 AND p.owner_user_id = $2`,
-      [req.params.id, req.user.id]
+       FROM patients p WHERE p.id = $1 AND p.clinic_id = $2`,
+      [req.params.id, req.clinic.id]
     );
     if (!result.rowCount) return res.status(404).json({ error: 'Patient not found.' });
     res.json({ patient: result.rows[0] });
@@ -127,8 +127,8 @@ router.get('/:id/dose-events', async (req, res, next) => {
         d.status, d.scheduled_for AS "scheduledFor", d.confirmed_at AS "confirmedAt"
       FROM dose_events d JOIN medications m ON m.id = d.medication_id
       JOIN patients p ON p.id = d.patient_id
-      WHERE d.patient_id = $1 AND p.owner_user_id = $2 AND d.scheduled_for >= now() - interval '7 days'
-      ORDER BY d.scheduled_for DESC LIMIT 100`, [req.params.id, req.user.id]);
+      WHERE d.patient_id = $1 AND p.clinic_id = $2 AND d.scheduled_for >= now() - interval '7 days'
+      ORDER BY d.scheduled_for DESC LIMIT 100`, [req.params.id, req.clinic.id]);
     res.json({ events: result.rows });
   } catch (error) { next(error); }
 });
@@ -146,8 +146,8 @@ router.post('/:id/dose-events', async (req, res, next) => {
   const client = await pool.connect();
   try {
     const medication = await client.query(`SELECT m.id FROM medications m JOIN patients p ON p.id = m.patient_id
-      WHERE m.id = $1 AND p.id = $2 AND p.owner_user_id = $3 AND m.active = true`,
-    [medicationId, req.params.id, req.user.id]);
+      WHERE m.id = $1 AND p.id = $2 AND p.clinic_id = $3 AND m.active = true`,
+    [medicationId, req.params.id, req.clinic.id]);
     if (!medication.rowCount) return res.status(404).json({ error: 'Medication not found.' });
     await client.query('BEGIN');
     const event = await client.query(`INSERT INTO dose_events (patient_id, medication_id, scheduled_for, status, confirmed_at)

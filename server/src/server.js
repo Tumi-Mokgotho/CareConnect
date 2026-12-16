@@ -65,12 +65,13 @@ const authLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHea
 app.use('/api/auth/register', authLimiter);
 app.use('/api/auth/login', authLimiter);
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/clinics', require('./routes/clinics'));
 app.use('/api/patients', require('./routes/patients'));
 app.use('/api/dashboard', require('./routes/dashboard'));
 app.use('/api/alerts', require('./routes/alerts'));
 app.use('/api/sms-logs', require('./routes/sms-logs'));
 
-const publicFiles = new Set(['index.html', 'dashboard.html', 'patients.html', 'add-patient.html', 'profile.html', 'alerts.html', 'sms-log.html', 'style.css', 'script.js']);
+const publicFiles = new Set(['index.html', 'dashboard.html', 'patients.html', 'add-patient.html', 'profile.html', 'alerts.html', 'sms-log.html', 'team.html', 'style.css', 'script.js']);
 app.get(['/', ...[...publicFiles].map(file => `/${file}`)], (req, res, next) => {
   const file = req.path === '/' ? 'index.html' : req.path.slice(1);
   if (!publicFiles.has(file)) return next();

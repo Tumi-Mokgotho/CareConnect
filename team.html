@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Team - CareConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark"><i class="fa-solid fa-heart-pulse"></i></div><div><div class="brand-name">CareConnect</div><div class="brand-subtitle">Medication Reminders</div></div></div>
+    <div class="menu-label">MENU</div>
+    <nav class="nav-menu">
+      <a class="nav-item" href="dashboard.html"><i class="fa-solid fa-gauge-high"></i><span>Dashboard</span></a>
+      <a class="nav-item" href="patients.html"><i class="fa-solid fa-user-group"></i><span>Patients</span></a>
+      <a class="nav-item" href="add-patient.html"><i class="fa-solid fa-person"></i><span>Add Patient</span></a>
+      <a class="nav-item" href="sms-log.html"><i class="fa-solid fa-message"></i><span>SMS Log</span></a>
+      <a class="nav-item" href="alerts.html"><i class="fa-solid fa-bell"></i><span>Alerts</span></a>
+    </nav>
+    <div class="scheduler-card"><div class="scheduler-title"><span class="setup-dot"></span>Clinic workspace</div><div class="scheduler-sub">SMS provider not configured</div></div>
+    <div class="sidebar-user"><div class="user-avatar">CC</div><div><div class="user-name">CareConnect User</div><div class="user-role">Clinic staff</div></div></div>
+  </aside>
+
+  <main class="main-content">
+    <div class="page-header">
+      <div><h1 class="page-title">Clinic team</h1><p class="page-subtitle">Manage who can access this clinic's patient records.</p></div>
+    </div>
+    <section class="card team-invite-card">
+      <h2 class="section-title">Invite a teammate</h2>
+      <p>Invitations expire after seven days. Copy the one-time link and share it directly with the invited person.</p>
+      <form id="invite-form" class="team-invite-form">
+        <div class="form-group"><label for="invite-email">Email address</label><input type="email" id="invite-email" required maxlength="254" placeholder="colleague@clinic.org"></div>
+        <div class="form-group"><label for="invite-role">Clinic role</label><select id="invite-role"><option value="staff">Staff</option><option value="admin">Clinic admin</option></select></div>
+        <button type="submit" class="btn btn-primary">Create invitation</button>
+      </form>
+      <div id="invite-result" class="invite-result" hidden>
+        <label for="invite-link">One-time invitation link</label>
+        <div class="invite-link-row"><input id="invite-link" type="url" readonly><button id="copy-invite-link" class="btn btn-outline" type="button">Copy link</button></div>
+        <p class="small-note">The link grants the role shown above. It can be accepted once and expires in seven days.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Current members</h2>
+      <div class="table-wrapper"><table id="team-members-table"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th></tr></thead><tbody><tr><td colspan="4">Loading members...</td></tr></tbody></table></div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Pending invitations</h2>
+      <div class="table-wrapper"><table id="team-invitations-table"><thead><tr><th>Email</th><th>Role</th><th>Expires</th></tr></thead><tbody><tr><td colspan="3">Loading invitations...</td></tr></tbody></table></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

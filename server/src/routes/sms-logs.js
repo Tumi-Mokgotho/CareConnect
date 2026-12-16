@@ -10,7 +10,7 @@ router.get('/', async (req, res, next) => {
     const result = await pool.query(`SELECT s.id, s.recipient_phone AS recipient, s.message,
         s.status, s.created_at AS "createdAt", p.full_name AS "patientName"
       FROM sms_logs s JOIN patients p ON p.id = s.patient_id
-      WHERE p.owner_user_id = $1 ORDER BY s.created_at DESC LIMIT 200`, [req.user.id]);
+      WHERE p.clinic_id = $1 ORDER BY s.created_at DESC LIMIT 200`, [req.clinic.id]);
     res.json({ messages: result.rows });
   } catch (error) { next(error); }
 });
