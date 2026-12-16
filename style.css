@@ -375,6 +375,22 @@ a {
     gap: 7px;
 }
 
+.setup-dot {
+    width: 8px;
+    height: 8px;
+    background: #f59e0b;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.setup-dot {
+    width: 8px;
+    height: 8px;
+    background: #f59e0b;
+    border-radius: 50%;
+    display: inline-block;
+}
+
 .live-dot {
     width: 8px;
     height: 8px;
@@ -529,7 +545,7 @@ a {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: #61d3ad;
+    background: #f59e0b;
     display: block;
 }
 
@@ -1783,4 +1799,15 @@ a {
     .stat-card {
         height: 145px;
     }
+}
+
+.firebase-setup-notice {
+    margin: 12px 0;
+    padding: 12px 14px;
+    border: 1px solid #f0d99c;
+    border-radius: 8px;
+    background: #fff9eb;
+    color: #644d17;
+    font-size: 12px;
+    line-height: 1.55;
 }

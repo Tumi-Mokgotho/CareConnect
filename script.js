@@ -12,10 +12,20 @@ const firebaseConfig = {
     appId: "YOUR_APP_ID"
 };
 
-// Initialize Firebase
-firebase.initializeApp(firebaseConfig);
-const db = firebase.firestore();
-const auth = firebase.auth();
+const firebaseConfigured = Object.values(firebaseConfig).every(value =>
+    typeof value === "string" && value.trim() !== "" && !value.startsWith("YOUR_")
+);
+
+let db = null;
+let auth = null;
+
+if (firebaseConfigured) {
+    if (!firebase.apps.length) {
+        firebase.initializeApp(firebaseConfig);
+    }
+    db = firebase.firestore();
+    auth = firebase.auth();
+}
 
 document.addEventListener('DOMContentLoaded', function() {
     'use strict';
@@ -29,6 +39,41 @@ document.addEventListener('DOMContentLoaded', function() {
     const showRegister = document.getElementById('show-register');
     const showLogin = document.getElementById('show-login');
     const formSubtitle = document.getElementById('form-subtitle');
+
+    if (!firebaseConfigured) {
+        const notice = document.createElement("div");
+        notice.className = "firebase-setup-notice";
+        notice.setAttribute("role", "status");
+        notice.textContent = "Firebase is not configured yet. Add your Firebase web app settings before using sign-in or patient records.";
+        const noticeTarget = document.querySelector(".auth-card") || document.querySelector(".main-content") || document.body;
+        noticeTarget.prepend(notice);
+
+        document.querySelectorAll("form button[type='submit']").forEach(button => {
+            button.disabled = true;
+            button.title = "Connect Firebase before submitting this form.";
+        });
+
+        const patientRows = document.querySelector("#patientTable tbody");
+        if (patientRows) {
+            patientRows.innerHTML = '<tr><td colspan="6">Connect Firebase to load patient records.</td></tr>';
+        }
+        const schedulePanel = document.querySelector(".schedule-panel .empty-panel");
+        if (schedulePanel) schedulePanel.textContent = "Connect Firebase to load medication schedules.";
+        const activityPanel = document.querySelector(".activity-panel .no-activity");
+        if (activityPanel) activityPanel.textContent = "Connect Firebase to load recent activity.";
+        const dateChip = document.querySelector(".date-chip");
+        if (dateChip) dateChip.textContent = "Firebase setup required";
+        const alerts = document.querySelector(".alerts-container");
+        if (alerts) {
+            alerts.innerHTML = '<div class="alerts-empty"><h2>Firebase setup required</h2><p>Connect Firebase to load alert records.</p></div>';
+        }
+        const profile = document.querySelector(".profile-content");
+        if (profile) {
+            profile.innerHTML = '<div class="empty-state">Connect Firebase to load patient details.</div>';
+            profile.style.display = "block";
+        }
+        return;
+    }
 
     // ========================================
     // TOGGLE BETWEEN LOGIN & REGISTER
@@ -388,7 +433,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="alerts-empty">
                     <div class="empty-bell"><i class="fa-solid fa-bell"></i></div>
                     <h2>No alerts</h2>
-                    <p>Alerts appear here automatically when patients miss their medication</p>
+                    <p>Alerts appear here when a patient’s adherence needs follow-up</p>
                 </div>
             `;
             return;
