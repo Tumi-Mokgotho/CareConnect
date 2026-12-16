@@ -1,4 +1,5 @@
 /* CareConnect interactive demo styles */
+body.demo-page{display:block;overflow-x:hidden}
 .demo-page{min-height:100vh;margin:0;background:#f3f7f6;color:#18334b;font-family:Inter,Arial,sans-serif}
 .demo-page *{box-sizing:border-box}
 .demo-page button,.demo-page a{font:inherit}
