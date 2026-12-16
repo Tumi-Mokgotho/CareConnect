@@ -1,6 +1,6 @@
 require('dotenv').config({ path: require('node:path').resolve(__dirname, '../../.env') });
 
-if (!process.env.SESSION_SECRET || process.env.SESSION_SECRET.length < 32) {
+if (!process.env.SESSION_SECRET || process.env.SESSION_SECRET.length < 32 || process.env.SESSION_SECRET.startsWith('replace-')) {
   throw new Error('SESSION_SECRET must be set to a random value with at least 32 characters.');
 }
 
@@ -61,7 +61,10 @@ app.get('/api/health', async (req, res, next) => {
     res.json({ status: 'ok', database: 'connected' });
   } catch (error) { next(error); }
 });
-app.use('/api/auth', rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHeaders: 'draft-7', legacyHeaders: false }), require('./routes/auth'));
+const authLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 20, standardHeaders: 'draft-7', legacyHeaders: false });
+app.use('/api/auth/register', authLimiter);
+app.use('/api/auth/login', authLimiter);
+app.use('/api/auth', require('./routes/auth'));
 app.use('/api/patients', require('./routes/patients'));
 app.use('/api/dashboard', require('./routes/dashboard'));
 app.use('/api/alerts', require('./routes/alerts'));

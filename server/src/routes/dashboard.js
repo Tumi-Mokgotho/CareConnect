@@ -10,7 +10,7 @@ router.get('/', async (req, res, next) => {
     const [stats, schedule, activity] = await Promise.all([
       pool.query(`SELECT
         (SELECT COUNT(*)::int FROM patients WHERE owner_user_id = $1) AS total_patients,
-        (SELECT COUNT(DISTINCT p.id)::int FROM patients p JOIN medications m ON m.patient_id = p.id AND m.active
+        (SELECT COUNT(m.id)::int FROM patients p JOIN medications m ON m.patient_id = p.id AND m.active
           WHERE p.owner_user_id = $1) AS active_schedules,
         (SELECT COUNT(*)::int FROM dose_events d JOIN patients p ON p.id = d.patient_id
           WHERE p.owner_user_id = $1 AND d.scheduled_for::date = CURRENT_DATE AND d.status = 'taken') AS confirmed_today,
