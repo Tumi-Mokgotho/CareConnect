@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CareConnect reminder and caregiver follow-up simulation">
+  <title>CareConnect Interactive Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body class="demo-page">
+  <header class="demo-topbar">
+    <a class="demo-brand" href="index.html"><span class="demo-mark" aria-hidden="true">+</span><span><b>CareConnect</b><small>Medication support</small></span></a>
+    <div class="demo-top-actions"><span class="demo-badge"><i></i>Simulation only - no SMS sent</span><button id="resetDemo" class="demo-reset" type="button">Reset scenario</button></div>
+  </header>
+  <main class="demo-container">
+    <section class="demo-intro">
+      <div><p class="demo-eyebrow">CARECONNECT / INTERACTIVE DEMO</p><h1>A simple reminder.<br><span>A circle of care.</span></h1>
+        <p>Try both outcomes: a patient confirmation, or a caregiver check-in when no reply arrives. All details below are fictional demo data.</p><a href="index.html" class="demo-back">Back to staff sign-in</a></div>
+      <aside class="demo-status-card" aria-live="polite" aria-atomic="true"><span id="statusBadge" class="demo-status-badge">READY</span><h2 id="statusTitle">Scenario ready</h2><p id="statusDescription">Send the scheduled reminder to begin.</p><div class="demo-dose-meta"><span>Scheduled dose</span><strong>Today at 8:00 AM</strong></div></aside>
+    </section>
+    <section class="demo-grid" aria-label="Patient and simulated phone">
+      <article class="demo-card">
+        <div class="demo-card-head"><div><p class="demo-eyebrow">DEMO PATIENT</p><h2>Gogo Maria</h2></div><span class="demo-avatar">GM</span></div>
+        <p class="demo-muted">72 years old <span aria-hidden="true">·</span> Limpopo</p>
+        <div class="demo-detail"><span class="demo-icon">Rx</span><div><small>MEDICATION</small><b>Blue blood pressure tablet</b><span>1 tablet · 8:00 AM</span></div></div>
+        <div class="demo-detail caregiver"><span class="demo-icon">ND</span><div><small>PRIMARY CAREGIVER</small><b>Nomsa (daughter)</b><span>Receives an alert if no confirmation arrives</span></div></div>
+        <p class="demo-note">Fictional example for demonstration only. Do not enter real patient details.</p>
+      </article>
+      <article class="demo-card">
+        <div class="demo-card-head"><div><p class="demo-eyebrow">SIMULATED SMS</p><h2>Patient phone</h2></div><span class="demo-network">No network connection</span></div>
+        <div class="demo-phone"><div class="demo-phone-head"><span>CareConnect</span><span id="phoneClock">8:00 AM</span></div><div id="messageThread" class="demo-thread" aria-live="polite" aria-label="Simulated SMS conversation"><p class="demo-empty">No messages yet. Send the reminder to begin.</p></div><div class="demo-phone-foot">Patient replies are simulated on this page.</div></div>
+      </article>
+    </section>
+    <section class="demo-card workflow">
+      <div class="demo-card-head workflow-head"><div><p class="demo-eyebrow">DOSE WORKFLOW</p><h2>Follow the dose from reminder to outcome</h2></div><span class="demo-muted">Advance the clock manually; no real timer is running.</span></div>
+      <ol class="demo-steps" aria-label="Dose workflow progress"><li data-step="reminder"><span>1</span>Reminder sent</li><li data-step="response"><span>2</span>Waiting for reply</li><li data-step="outcome"><span>3</span>Record outcome</li><li data-step="followup"><span>4</span>Caregiver follow-up</li></ol>
+      <div class="demo-actions"><button id="sendReminder" class="demo-button primary" type="button">Send scheduled reminder</button><button id="advanceClock" class="demo-button" type="button" disabled>Advance clock by 30 minutes</button><button id="replyOne" class="demo-button" type="button" disabled>Simulate patient reply "1"</button></div>
+      <p id="actionHint" class="demo-hint" aria-live="polite">Choose a reminder or response path to begin.</p>
+      <section id="caregiverAlert" class="demo-alert" hidden aria-labelledby="alertTitle"><div class="demo-card-head"><div><p class="demo-eyebrow">CAREGIVER ALERT / SIMULATED</p><h3 id="alertTitle">No confirmation received</h3></div><span class="demo-alert-mark">!</span></div>
+        <p id="caregiverAlertMessage" class="demo-alert-message"></p><p id="followupStatus" class="demo-followup-status" aria-live="polite"></p>
+        <div id="followupActions" class="demo-actions"><button class="demo-button" data-followup="reported-taken" type="button">Patient says dose was taken</button><button class="demo-button" data-followup="reported-not-taken" type="button">Patient reports dose was not taken</button><button class="demo-button" data-followup="unable-to-reach" type="button">Unable to reach patient</button></div>
+      </section>
+    </section>
+    <section class="demo-card history"><div class="demo-card-head"><div><p class="demo-eyebrow">AUDIT TRAIL</p><h2>Recent activity</h2></div><span class="demo-local">Saved in this browser only</span></div><ol id="eventList" class="demo-events" aria-live="polite"><li class="demo-empty">Activity will appear here as you run the scenario.</li></ol></section>
+    <footer class="demo-footer"><span>CareConnect prototype</span><span>This simulation does not send SMS or provide medical advice.</span></footer>
+  </main>
+  <script src="demo.js"></script>
+</body>
+</html>
