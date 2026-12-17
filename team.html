@@ -29,6 +29,15 @@
     <div class="page-header">
       <div><h1 class="page-title">Clinic team</h1><p class="page-subtitle">Manage who can access this clinic's patient records.</p></div>
     </div>
+    <section class="card" id="clinic-reminder-settings-card">
+      <h2 class="section-title">Dose follow-up settings</h2>
+      <p>Choose the clinic time zone and how long the system waits after a scheduled dose before creating a missed-dose alert.</p>
+      <form id="clinic-reminder-settings-form" class="team-invite-form">
+        <div class="form-group"><label for="clinic-time-zone">Clinic time zone</label><input id="clinic-time-zone" type="text" value="Africa/Johannesburg" required maxlength="100" placeholder="Africa/Johannesburg"><span class="small-note">Use an IANA time zone, such as Africa/Johannesburg or Europe/London.</span></div>
+        <div class="form-group"><label for="missed-dose-grace">Wait before creating a missed-dose alert</label><input id="missed-dose-grace" type="number" min="5" max="180" step="5" value="30" required><span class="small-note">Choose 5 to 180 minutes. The default is 30 minutes.</span></div>
+        <button type="submit" class="btn btn-primary">Save follow-up settings</button>
+      </form>
+    </section>
     <section class="card team-invite-card">
       <h2 class="section-title">Invite a teammate</h2>
       <p>Invitations expire after seven days. Copy the one-time link and share it directly with the invited person.</p>

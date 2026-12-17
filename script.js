@@ -1,17 +1,382 @@
-Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌÛm=NãZñã≠¶Îeäw¨’ëΩç’µïπ–πÖëëŸïπ—1•Õ—ïπï»†ù=5Ωπ—ïπ—1ΩÖëïêú∞Ä†§ÄÙ¯ÅÏ(ÄÄù’ÕîÅÕ—…•ç–úÏ((ÄÅçΩπÕ–Å¡ÖùîÄÙÅ›•πëΩ‹π±ΩçÖ—•Ω∏π¡Ö—°πÖµîπÕ¡±•–†úºú§π¡Ω¿†§ÅÒÄù•πëï‡π°—µ∞úÏ(ÄÅçΩπÕ–Å•Õ1Ωù•πAÖùîÄÙÅ¡ÖùîÄÙÙÙÄù•πëï‡π°—µ∞úÏ(ÄÅçΩπÕ–ÅâÂ%êÄÙÅ•êÄÙ¯ÅëΩç’µïπ–πùï—±ïµïπ—	Â%ê°•ê§Ï((ÄÅÖÕÂπåÅô’πç—•Ω∏ÅÖ¡§°¡Ö—†∞ÅΩ¡—•ΩπÃÄÙÅÌÙ§ÅÏ(ÄÄÄÅçΩπÕ–Å…ïÕ¡ΩπÕîÄÙÅÖ›Ö•–Åôï—ç†°ÄΩÖ¡§ëÌ¡Ö—°ıÄ∞ÅÏ(ÄÄÄÄÄÅç…ïëïπ—•Ö±ÃËÄùÕÖµîµΩ…•ù•∏ú∞(ÄÄÄÄÄÄ∏∏πΩ¡—•ΩπÃ∞(ÄÄÄÄÄÅ°ïÖëï…ÃËÅÏÄ∏∏∏°Ω¡—•ΩπÃπâΩë‰Ä¸ÅÏÄùΩπ—ïπ–µQÂ¡îúËÄùÖ¡¡±•çÖ—•Ω∏Ω©ÕΩ∏úÅÙÄËÅÌÙ§∞Ä∏∏∏°Ω¡—•ΩπÃπ°ïÖëï…ÃÅÒÅÌÙ§ÅÙ(ÄÄÄÅÙ§Ï(ÄÄÄÅ•òÄ°…ïÕ¡ΩπÕîπÕ—Ö—’ÃÄÙÙÙÄ»¿–§Å…ï—’…∏Åπ’±∞Ï(ÄÄÄÅçΩπÕ–Å¡ÖÂ±ΩÖêÄÙÅÖ›Ö•–Å…ïÕ¡ΩπÕîπ©ÕΩ∏†§πçÖ—ç†††§ÄÙ¯Ä°ÌÙ§§Ï(ÄÄÄÅ•òÄ†Ö…ïÕ¡ΩπÕîπΩ¨§Å—°…Ω‹Åπï‹Å……Ω»°¡ÖÂ±ΩÖêπï……Ω»ÅÒÄùIï≈’ïÕ–ÅôÖ•±ïê∏ÅA±ïÖÕîÅ—…‰ÅÖùÖ•∏∏ú§Ï(ÄÄÄÅ…ï—’…∏Å¡ÖÂ±ΩÖêÏ(ÄÅÙ((ÄÅçΩπÕ–ÅïÕçÖ¡ï!—µ∞ÄÙÅŸÖ±’îÄÙ¯ÅM—…•πú°ŸÖ±’îÄ¸¸Äúú§π…ï¡±Öçî†Ωlò¯àùtΩú∞Åç°Ö»ÄÙ¯Ä°Ï(ÄÄÄÄúòúËÄúôÖµ¿Ïú∞ÄúúËÄúô±–Ïú∞Äú¯úËÄúôù–Ïú∞ÄúàúËÄúô≈’Ω–Ïú∞ÄàúàËÄúòåÃ‰Ïú(ÄÅÙ•mç°Ö…t§Ï((ÄÅô’πç—•Ω∏ÅπΩ—•ô‰°µïÕÕÖùî∞Å—Â¡îÄÙÄùÕ’ççïÕÃú§ÅÏ(ÄÄÄÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úππΩ—•ô•çÖ—•Ω∏ú§¸π…ïµΩŸî†§Ï(ÄÄÄÅçΩπÕ–Åï±ïµïπ–ÄÙÅëΩç’µïπ–πç…ïÖ—ï±ïµïπ–†ùë•ÿú§Ï(ÄÄÄÅï±ïµïπ–πç±ÖÕÕ9ÖµîÄÙÅÅπΩ—•ô•çÖ—•Ω∏ÄëÌ—Â¡ïıÄÏ(ÄÄÄÅï±ïµïπ–πÕï———…•â’—î†ù…Ω±îú∞ÄùÕ—Ö—’Ãú§Ï(ÄÄÄÅï±ïµïπ–π—ï·—Ωπ—ïπ–ÄÙÅµïÕÕÖùîÏ(ÄÄÄÅëΩç’µïπ–πâΩë‰πÖ¡¡ïπë°•±ê°ï±ïµïπ–§Ï(ÄÄÄÅ›•πëΩ‹πÕï—Q•µïΩ’–††§ÄÙ¯Åï±ïµïπ–π…ïµΩŸî†§∞Ä–‘¿¿§Ï(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÕï—	’——Ωπ	’Õ‰°â’——Ω∏∞Åâ’Õ‰∞Å—ï·–§ÅÏ(ÄÄÄÅ•òÄ†Öâ’——Ω∏§Å…ï—’…∏Ï(ÄÄÄÅ•òÄ°â’Õ‰§ÅÏ(ÄÄÄÄÄÅâ’——Ω∏πëÖ—ÖÕï–πΩ…•ù•πÖ±Qï·–ÄÙÅâ’——Ω∏π—ï·—Ωπ—ïπ–Ï(ÄÄÄÄÄÅâ’——Ω∏πë•ÕÖâ±ïêÄÙÅ—…’îÏ(ÄÄÄÄÄÅâ’——Ω∏π—ï·—Ωπ—ïπ–ÄÙÅ—ï·–Ï(ÄÄÄÅÙÅï±ÕîÅÏ(ÄÄÄÄÄÅâ’——Ω∏πë•ÕÖâ±ïêÄÙÅôÖ±ÕîÏ(ÄÄÄÄÄÅâ’——Ω∏π—ï·—Ωπ—ïπ–ÄÙÅâ’——Ω∏πëÖ—ÖÕï–πΩ…•ù•πÖ±Qï·–ÅÒÅ—ï·–Ï(ÄÄÄÄÄÅëï±ï—îÅâ’——Ω∏πëÖ—ÖÕï–πΩ…•ù•πÖ±Qï·–Ï(ÄÄÄÅÙ(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÖ——Öç°1ΩùΩ’–°ÕïÕÕ•Ω∏§ÅÏ(ÄÄÄÅçΩπÕ–ÅÏÅ’Õï»∞Åç±•π•çÃÄÙÅmt∞ÅÖç—•Ÿï±•π•ç%ê∞ÅÖç—•ŸïIΩ±îÅÙÄÙÅÕïÕÕ•Ω∏Ï(ÄÄÄÅçΩπÕ–ÅÕ•ëïâÖ»ÄÙÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úπÕ•ëïâÖ»µ’Õï»ú§Ï(ÄÄÄÅçΩπÕ–Å•πôºÄÙÅÕ•ëïâÖ»¸π≈’ï…ÂMï±ïç—Ω»†ùë•ÿÈ±ÖÕ–µç°•±êú§Ï(ÄÄÄÅ•òÄ†Ö•πôºÅÒÅ•πôºπ≈’ï…ÂMï±ïç—Ω»†úπ±ΩùΩ’–µâ—∏ú§§Å…ï—’…∏Ï(ÄÄÄÅçΩπÕ–ÅπÖµîÄÙÅ•πôºπ≈’ï…ÂMï±ïç—Ω»†úπ’Õï»µπÖµîú§Ï(ÄÄÄÅçΩπÕ–Å…Ω±îÄÙÅ•πôºπ≈’ï…ÂMï±ïç—Ω»†úπ’Õï»µ…Ω±îú§Ï(ÄÄÄÅ•òÄ°πÖµî§ÅπÖµîπ—ï·—Ωπ—ïπ–ÄÙÅ’Õï»ππÖµîÏ(ÄÄÄÅ•òÄ°…Ω±î§Å…Ω±îπ—ï·—Ωπ—ïπ–ÄÙÅÖç—•ŸïIΩ±îÄ¸ÅÄëÌÖç—•ŸïIΩ±ïÙÉ
-‹ÄëÌ’Õï»πïµÖ•±ıÄÄËÅ’Õï»πïµÖ•∞Ï(ÄÄÄÅçΩπÕ–ÅÖŸÖ—Ö»ÄÙÅÕ•ëïâÖ»π≈’ï…ÂMï±ïç—Ω»†úπ’Õï»µÖŸÖ—Ö»ú§Ï(ÄÄÄÅ•òÄ°ÖŸÖ—Ö»§ÅÖŸÖ—Ö»π—ï·—Ωπ—ïπ–ÄÙÅ’Õï»ππÖµîπÕ¡±•–†ΩqÃ¨º§πµÖ¿°¡Ö…–ÄÙ¯Å¡Ö…—l¡t§π©Ω•∏†úú§πÕ±•çî†¿∞Ä»§π—ΩU¡¡ï…ÖÕî†§Ï(ÄÄÄÅ•òÄ°ç±•π•çÃπ±ïπù—†Ä¯ÄƒÄòòÄÖ•πôºπ≈’ï…ÂMï±ïç—Ω»†úπç±•π•åµÕ›•—ç°ï»ú§§ÅÏ(ÄÄÄÄÄÅçΩπÕ–ÅÕï±ïç–ÄÙÅëΩç’µïπ–πç…ïÖ—ï±ïµïπ–†ùÕï±ïç–ú§Ï(ÄÄÄÄÄÅÕï±ïç–πç±ÖÕÕ9ÖµîÄÙÄùç±•π•åµÕ›•—ç°ï»úÏ(ÄÄÄÄÄÅÕï±ïç–πÕï———…•â’—î†ùÖ…•Ñµ±Öâï∞ú∞Äùç—•ŸîÅç±•π•åú§Ï(ÄÄÄÄÄÅÕï±ïç–π•ππï…!Q50ÄÙÅç±•π•çÃπµÖ¿°ç±•π•åÄÙ¯ÅÄÒΩ¡—•Ω∏ÅŸÖ±’îÙàëÌïÕçÖ¡ï!—µ∞°ç±•π•åπ•ê•ÙàÄëÌM—…•πú°ç±•π•åπ•ê§ÄÙÙÙÅM—…•πú°Öç—•Ÿï±•π•ç%ê§Ä¸ÄùÕï±ïç—ïêúÄËÄúùÙ¯ëÌïÕçÖ¡ï!—µ∞°ç±•π•åππÖµî•ÙΩΩ¡—•Ω∏˘Ä§π©Ω•∏†úú§Ï(ÄÄÄÄÄÅÕï±ïç–πÖëëŸïπ—1•Õ—ïπï»†ùç°Öπùîú∞ÅÖÕÂπåÄ†§ÄÙ¯ÅÏ(ÄÄÄÄÄÄÄÅ—…‰ÅÏ(ÄÄÄÄÄÄÄÄÄÅÖ›Ö•–ÅÖ¡§†úΩÖ’—†ΩÖç—•Ÿîµç±•π•åú∞ÅÏÅµï—°ΩêËÄùA=MPú∞ÅâΩë‰ËÅ)M=8πÕ—…•πù•ô‰°ÏÅç±•π•ç%êËÅÕï±ïç–πŸÖ±’îÅÙ§ÅÙ§Ï(ÄÄÄÄÄÄÄÄÄÅ›•πëΩ‹π±ΩçÖ—•Ω∏π…ï±ΩÖê†§Ï(ÄÄÄÄÄÄÄÅÙÅçÖ—ç†Ä°ï……Ω»§ÅÏÅπΩ—•ô‰°ï……Ω»πµïÕÕÖùî∞Äùï……Ω»ú§ÏÅÙ(ÄÄÄÄÄÅÙ§Ï(ÄÄÄÄÄÅ•πôºπ•πÕï…—	ïôΩ…î°Õï±ïç–∞ÅπÖµîÅÒÅ•πôºπô•…Õ—°•±ê§Ï(ÄÄÄÅÙ(ÄÄÄÅ•òÄ°lùΩ›πï»ú∞ÄùÖëµ•∏ùtπ•πç±’ëïÃ°Öç—•ŸïIΩ±î§ÄòòÄÖëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úπ—ïÖ¥µπÖÿµ±•π¨ú§§ÅÏ(ÄÄÄÄÄÅçΩπÕ–ÅπÖÿÄÙÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úππÖÿµµïπ‘ú§Ï(ÄÄÄÄÄÅ•òÄ°πÖÿ§ÅÏ(ÄÄÄÄÄÄÄÅçΩπÕ–Å±•π¨ÄÙÅëΩç’µïπ–πç…ïÖ—ï±ïµïπ–†ùÑú§Ï(ÄÄÄÄÄÄÄÅ±•π¨πç±ÖÕÕ9ÖµîÄÙÅÅπÖÿµ•—ï¥Å—ïÖ¥µπÖÿµ±•π¨ëÌ¡ÖùîÄÙÙÙÄù—ïÖ¥π°—µ∞úÄ¸ÄúÅÖç—•ŸîúÄËÄúùıÄÏ(ÄÄÄÄÄÄÄÅ±•π¨π°…ïòÄÙÄù—ïÖ¥π°—µ∞úÏ(ÄÄÄÄÄÄÄÅ±•π¨π•ππï…!Q50ÄÙÄúÒ§Åç±ÖÕÃÙâôÑµÕΩ±•êÅôÑµ’Õï…ÃµùïÖ»à¯Ω§¯ÒÕ¡Ö∏˘QïÖ¥ΩÕ¡Ö∏¯úÏ(ÄÄÄÄÄÄÄÅπÖÿπÖ¡¡ïπë°•±ê°±•π¨§Ï(ÄÄÄÄÄÅÙ(ÄÄÄÅÙ(ÄÄÄÅçΩπÕ–Åâ’——Ω∏ÄÙÅëΩç’µïπ–πç…ïÖ—ï±ïµïπ–†ùâ’——Ω∏ú§Ï(ÄÄÄÅâ’——Ω∏πç±ÖÕÕ9ÖµîÄÙÄùâ—∏Åâ—∏µΩ’—±•πîÅâ—∏µÕ¥Å±ΩùΩ’–µâ—∏úÏ(ÄÄÄÅâ’——Ω∏π—Â¡îÄÙÄùâ’——Ω∏úÏ(ÄÄÄÅâ’——Ω∏π—ï·—Ωπ—ïπ–ÄÙÄù1ΩùΩ’–úÏ(ÄÄÄÅâ’——Ω∏πÖëëŸïπ—1•Õ—ïπï»†ùç±•ç¨ú∞ÅÖÕÂπåÄ†§ÄÙ¯ÅÏ(ÄÄÄÄÄÅ—…‰ÅÏÅÖ›Ö•–ÅÖ¡§†úΩÖ’—†Ω±ΩùΩ’–ú∞ÅÏÅµï—°ΩêËÄùA=MPúÅÙ§ÏÅ›•πëΩ‹π±ΩçÖ—•Ω∏π°…ïòÄÙÄù•πëï‡π°—µ∞úÏÅÙ(ÄÄÄÄÄÅçÖ—ç†Ä°ï……Ω»§ÅÏÅπΩ—•ô‰°ï……Ω»πµïÕÕÖùî∞Äùï……Ω»ú§ÏÅÙ(ÄÄÄÅÙ§Ï(ÄÄÄÅ•πôºπÖ¡¡ïπë°•±ê°â’——Ω∏§Ï(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÕï—	Öç≠ïπëM—Ö—’Ã°ÕïÕÕ•Ω∏§ÅÏ(ÄÄÄÅçΩπÕ–Å—•—±îÄÙÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úπÕç°ïë’±ï»µ—•—±îú§Ï(ÄÄÄÅçΩπÕ–ÅÕ’â—•—±îÄÙÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úπÕç°ïë’±ï»µÕ’àú§Ï(ÄÄÄÅ•òÄ°—•—±î§Å—•—±îπ•ππï…!Q50ÄÙÄúÒÕ¡Ö∏Åç±ÖÕÃÙâÕï—’¿µëΩ–à¯ΩÕ¡Ö∏˘AΩÕ—ù…ïME0ÅçΩππïç—ïêúÏ(ÄÄÄÅ•òÄ°Õ’â—•—±î§ÅÕ’â—•—±îπ—ï·—Ωπ—ïπ–ÄÙÄùM5LÅ¡…ΩŸ•ëï»ÅπΩ–ÅçΩπô•ù’…ïêúÏ(ÄÄÄÅçΩπÕ–ÅÖç—•Ÿï±•π•åÄÙÅÕïÕÕ•Ω∏πç±•π•çÃπô•πê°ç±•π•åÄÙ¯ÅM—…•πú°ç±•π•åπ•ê§ÄÙÙÙÅM—…•πú°ÕïÕÕ•Ω∏πÖç—•Ÿï±•π•ç%ê§§Ï(ÄÄÄÅçΩπÕ–Åâ…ÖπëM’â—•—±îÄÙÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úπâ…ÖπêµÕ’â—•—±îú§Ï(ÄÄÄÅ•òÄ°Öç—•Ÿï±•π•åÄòòÅâ…ÖπëM’â—•—±î§Åâ…ÖπëM’â—•—±îπ—ï·—Ωπ—ïπ–ÄÙÅÖç—•Ÿï±•π•åππÖµîÏ(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÕï—’¡’—°AÖùî†§ÅÏ(ÄÄÄÅçΩπÕ–Å±Ωù•πΩ…¥ÄÙÅâÂ%ê†ù±Ωù•∏µôΩ…¥ú§Ï(ÄÄÄÅçΩπÕ–Å…ïù•Õ—ï…Ω…¥ÄÙÅâÂ%ê†ù…ïù•Õ—ï»µôΩ…¥ú§Ï(ÄÄÄÅçΩπÕ–ÅÕ’â—•—±îÄÙÅâÂ%ê†ùôΩ…¥µÕ’â—•—±îú§Ï(ÄÄÄÅ•òÄ°âÂ%ê†ù…ïúµ¡ÖÕÕ›Ω…êú§§ÅÏ(ÄÄÄÄÄÅâÂ%ê†ù…ïúµ¡ÖÕÕ›Ω…êú§πµ•π1ïπù—†ÄÙÄƒ»Ï(ÄÄÄÄÄÅâÂ%ê†ù…ïúµ¡ÖÕÕ›Ω…êú§πµÖ·1ïπù—†ÄÙÄƒ»‡Ï(ÄÄÄÄÄÅâÂ%ê†ù…ïúµ¡ÖÕÕ›Ω…êú§π¡±Öçï°Ω±ëï»ÄÙÄù–Å±ïÖÕ–Äƒ»Åç°Ö…Öç—ï…ÃúÏ(ÄÄÄÅÙ(ÄÄÄÅçΩπÕ–Å•πŸ•—Ö—•ΩπQΩ≠ï∏ÄÙÅπï‹ÅUI1MïÖ…ç°AÖ…ÖµÃ°›•πëΩ‹π±ΩçÖ—•Ω∏πÕïÖ…ç†§πùï–†ù•πŸ•—îú§Ï(ÄÄÄÅ•òÄ°âÂ%ê†ù…ïúµç±•π•åµπÖµîú§§ÅâÂ%ê†ù…ïúµç±•π•åµπÖµîú§π…ï≈’•…ïêÄÙÄÖ•πŸ•—Ö—•ΩπQΩ≠ï∏Ï(ÄÄÄÅ•òÄ°•πŸ•—Ö—•ΩπQΩ≠ï∏§ÅÏ(ÄÄÄÄÄÅ…ïù•Õ—ï…Ω…¥πç±ÖÕÕ1•Õ–π…ïµΩŸî†ù°•ëëï∏ú§Ï(ÄÄÄÄÄÅ±Ωù•πΩ…¥πÕ—Â±îπë•Õ¡±Ö‰ÄÙÄùπΩπîúÏ(ÄÄÄÄÄÅÕ’â—•—±îπ—ï·—Ωπ—ïπ–ÄÙÄùççï¡–Å±•π•åÅ%πŸ•—Ö—•Ω∏úÏ(ÄÄÄÄÄÅâÂ%ê†ùç±•π•åµπÖµîµù…Ω’¿ú§π°•ëëï∏ÄÙÅ—…’îÏ(ÄÄÄÄÄÅçΩπÕ–ÅπΩ—•çîÄÙÅëΩç’µïπ–πç…ïÖ—ï±ïµïπ–†ù¿ú§Ï(ÄÄÄÄÄÅπΩ—•çîπç±ÖÕÕ9ÖµîÄÙÄù¡ÖùîµÕ’â—•—±îúÏ(ÄÄÄÄÄÅπΩ—•çîπ—ï·—Ωπ—ïπ–ÄÙÄù…ïÖ—îÅÖ∏ÅÖççΩ’π–Å›•—†Å—°îÅïµÖ•∞ÅÖëë…ïÕÃÅ—°Ö–Å…ïçï•ŸïêÅ—°•ÃÅ•πŸ•—Ö—•Ω∏∞ÅΩ»ÅÕ•ù∏Å•∏Å—ºÅÖççï¡–Å•–∏úÏ(ÄÄÄÄÄÅ…ïù•Õ—ï…Ω…¥π¡…ï¡ïπê°πΩ—•çî§Ï(ÄÄÄÄÄÅÖ¡§°ÄΩç±•π•çÃΩ•πŸ•—Ö—•Ω∏˝—Ω≠ï∏ÙëÌïπçΩëïUI%Ωµ¡Ωπïπ–°•πŸ•—Ö—•ΩπQΩ≠ï∏•ıÄ§π—°ï∏†°ÏÅ•πŸ•—Ö—•Ω∏ÅÙ§ÄÙ¯ÅÏ(ÄÄÄÄÄÄÄÅπΩ—•çîπ—ï·—Ωπ—ïπ–ÄÙÅÅ%πŸ•—Ö—•Ω∏Å—ºÄëÌ•πŸ•—Ö—•Ω∏πç±•π•ç9ÖµïÙÅôΩ»ÄëÌ•πŸ•—Ö—•Ω∏πïµÖ•±ÙÅÖÃÄëÌ•πŸ•—Ö—•Ω∏π…Ω±ïÙ∏ÅUÕîÅ—°Ö–ÅïµÖ•∞ÅÖëë…ïÕÃÅ—ºÅ©Ω•∏πÄÏ(ÄÄÄÄÄÅÙ§πçÖ—ç†°ï……Ω»ÄÙ¯ÅÏÅπΩ—•çîπ—ï·—Ωπ—ïπ–ÄÙÅï……Ω»πµïÕÕÖùîÏÅÙ§Ï(ÄÄÄÅÙ(ÄÄÄÅâÂ%ê†ùÕ°Ω‹µ…ïù•Õ—ï»ú§¸πÖëëŸïπ—1•Õ—ïπï»†ùç±•ç¨ú∞Ä†§ÄÙ¯ÅÏ(ÄÄÄÄÄÅ±Ωù•πΩ…¥πÕ—Â±îπë•Õ¡±Ö‰ÄÙÄùπΩπîúÏ(ÄÄÄÄÄÅ…ïù•Õ—ï…Ω…¥πç±ÖÕÕ1•Õ–π…ïµΩŸî†ù°•ëëï∏ú§Ï(ÄÄÄÄÄÅÕ’â—•—±îπ—ï·—Ωπ—ïπ–ÄÙÅ•πŸ•—Ö—•ΩπQΩ≠ï∏Ä¸Äùççï¡–Å±•π•åÅ%πŸ•—Ö—•Ω∏úÄËÄù…ïÖ—îÅ±•π•åÅççΩ’π–úÏ(ÄÄÄÅÙ§Ï(ÄÄÄÅâÂ%ê†ùÕ°Ω‹µ±Ωù•∏ú§¸πÖëëŸïπ—1•Õ—ïπï»†ùç±•ç¨ú∞Ä†§ÄÙ¯ÅÏ(ÄÄÄÄÄÅ…ïù•Õ—ï…Ω…¥πç±ÖÕÕ1•Õ–πÖëê†ù°•ëëï∏ú§Ï(ÄÄÄÄÄÅ±Ωù•πΩ…¥πÕ—Â±îπë•Õ¡±Ö‰ÄÙÄùô±ï‡úÏ(ÄÄÄÄÄÅÕ’â—•—±îπ—ï·—Ωπ—ïπ–ÄÙÄùëµ•∏Å1Ωù•∏úÏ(ÄÄÄÅÙ§Ï((ÄÄÄÅçΩπÕ–ÅÕ’âµ•—’—†ÄÙÅôΩ…¥ÄÙ¯ÅÖÕÂπåÅïŸïπ–ÄÙ¯ÅÏ(ÄÄÄÄÄÅïŸïπ–π¡…ïŸïπ—ïôÖ’±–†§Ï(ÄÄÄÄÄÅçΩπÕ–Å…ïù•Õ—ï»ÄÙÅôΩ…¥π•êÄÙÙÙÄù…ïù•Õ—ï»µôΩ…¥úÏ(ÄÄÄÄÄÅçΩπÕ–Åâ’——Ω∏ÄÙÅôΩ…¥π≈’ï…ÂMï±ïç—Ω»†ùm—Â¡îÙâÕ’âµ•–âtú§Ï(ÄÄÄÄÄÅçΩπÕ–ÅïµÖ•∞ÄÙÅôΩ…¥π≈’ï…ÂMï±ïç—Ω»°…ïù•Õ—ï»Ä¸Äúç…ïúµïµÖ•∞úÄËÄúç±Ωù•∏µïµÖ•∞ú§πŸÖ±’îπ—…•¥†§Ï(ÄÄÄÄÄÅçΩπÕ–Å¡ÖÕÕ›Ω…êÄÙÅôΩ…¥π≈’ï…ÂMï±ïç—Ω»°…ïù•Õ—ï»Ä¸Äúç…ïúµ¡ÖÕÕ›Ω…êúÄËÄúç±Ωù•∏µ¡ÖÕÕ›Ω…êú§πŸÖ±’îÏ(ÄÄÄÄÄÅçΩπÕ–ÅâΩë‰ÄÙÅÏÅïµÖ•∞∞Å¡ÖÕÕ›Ω…êÅÙÏ(ÄÄÄÄÄÅ•òÄ°…ïù•Õ—ï»§ÅÏ(ÄÄÄÄÄÄÄÅâΩë‰ππÖµîÄÙÅâÂ%ê†ù…ïúµπÖµîú§πŸÖ±’îπ—…•¥†§Ï(ÄÄÄÄÄÄÄÅâΩë‰πç±•π•ç9ÖµîÄÙÅâÂ%ê†ù…ïúµç±•π•åµπÖµîú§πŸÖ±’îπ—…•¥†§Ï(ÄÄÄÄÄÄÄÅ•òÄ°•πŸ•—Ö—•ΩπQΩ≠ï∏§ÅâΩë‰π•πŸ•—Ö—•ΩπQΩ≠ï∏ÄÙÅ•πŸ•—Ö—•ΩπQΩ≠ï∏Ï(ÄÄÄÄÄÅÙ(ÄÄÄÄÄÅÕï—	’——Ωπ	’Õ‰°â’——Ω∏∞Å—…’î∞Å…ïù•Õ—ï»Ä¸Äù…ïÖ—•πúÅÖççΩ’π–∏∏∏úÄËÄùM•ùπ•πúÅ•∏∏∏∏ú§Ï(ÄÄÄÄÄÅ—…‰ÅÏ(ÄÄÄÄÄÄÄÅÖ›Ö•–ÅÖ¡§°ÄΩÖ’—†ºëÌ…ïù•Õ—ï»Ä¸Äù…ïù•Õ—ï»úÄËÄù±Ωù•∏ùıÄ∞ÅÏÅµï—°ΩêËÄùA=MPú∞ÅâΩë‰ËÅ)M=8πÕ—…•πù•ô‰°âΩë‰§ÅÙ§Ï(ÄÄÄÄÄÄÄÅ•òÄ†Ö…ïù•Õ—ï»ÄòòÅ•πŸ•—Ö—•ΩπQΩ≠ï∏§ÅÏ(ÄÄÄÄÄÄÄÄÄÅÖ›Ö•–ÅÖ¡§†úΩç±•π•çÃΩ•πŸ•—Ö—•ΩπÃΩÖççï¡–ú∞ÅÏÅµï—°ΩêËÄùA=MPú∞ÅâΩë‰ËÅ)M=8πÕ—…•πù•ô‰°ÏÅ—Ω≠ï∏ËÅ•πŸ•—Ö—•ΩπQΩ≠ï∏ÅÙ§ÅÙ§Ï(ÄÄÄÄÄÄÄÅÙ(ÄÄÄÄÄÄÄÅ›•πëΩ‹π±ΩçÖ—•Ω∏π°…ïòÄÙÄùëÖÕ°âΩÖ…êπ°—µ∞úÏ(ÄÄÄÄÄÅÙÅçÖ—ç†Ä°ï……Ω»§ÅÏ(ÄÄÄÄÄÄÄÅπΩ—•ô‰°ï……Ω»πµïÕÕÖùî∞Äùï……Ω»ú§Ï(ÄÄÄÄÄÄÄÅÕï—	’——Ωπ	’Õ‰°â’——Ω∏∞ÅôÖ±Õî§Ï(ÄÄÄÄÄÅÙ(ÄÄÄÅÙÏ(ÄÄÄÅ±Ωù•πΩ…¥¸πÖëëŸïπ—1•Õ—ïπï»†ùÕ’âµ•–ú∞ÅÕ’âµ•—’—†°±Ωù•πΩ…¥§§Ï(ÄÄÄÅ…ïù•Õ—ï…Ω…¥¸πÖëëŸïπ—1•Õ—ïπï»†ùÕ’âµ•–ú∞ÅÕ’âµ•—’—†°…ïù•Õ—ï…Ω…¥§§Ï(ÄÄÄÅÖ¡§†úΩÖ’—†Ωµîú§π—°ï∏°ÖÕÂπåÄ†§ÄÙ¯ÅÏ(ÄÄÄÄÄÅ•òÄ°•πŸ•—Ö—•ΩπQΩ≠ï∏§ÅÖ›Ö•–ÅÖ¡§†úΩç±•π•çÃΩ•πŸ•—Ö—•ΩπÃΩÖççï¡–ú∞ÅÏÅµï—°ΩêËÄùA=MPú∞ÅâΩë‰ËÅ)M=8πÕ—…•πù•ô‰°ÏÅ—Ω≠ï∏ËÅ•πŸ•—Ö—•ΩπQΩ≠ï∏ÅÙ§ÅÙ§Ï(ÄÄÄÄÄÅ›•πëΩ‹π±ΩçÖ—•Ω∏π°…ïòÄÙÄùëÖÕ°âΩÖ…êπ°—µ∞úÏ(ÄÄÄÅÙ§πçÖ—ç†°ï……Ω»ÄÙ¯ÅÏ(ÄÄÄÄÄÅ•òÄ°•πŸ•—Ö—•ΩπQΩ≠ï∏ÄòòÅï……Ω»πµïÕÕÖùîÄÑÙÙÄùA±ïÖÕîÅÕ•ù∏Å•∏Å—ºÅçΩπ—•π’î∏ú§ÅπΩ—•ô‰°ï……Ω»πµïÕÕÖùî∞Äùï……Ω»ú§Ï(ÄÄÄÅÙ§Ï(ÄÅÙ((ÄÅÖÕÂπåÅô’πç—•Ω∏Å±ΩÖëAÖ—•ïπ—Ã†§ÅÏ(ÄÄÄÅçΩπÕ–ÅâΩë‰ÄÙÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω»†úç¡Ö—•ïπ—QÖâ±îÅ—âΩë‰ú§Ï(ÄÄÄÅ•òÄ†ÖâΩë‰§Å…ï—’…∏Ï(ÄÄÄÅ—…‰ÅÏ(ÄÄÄÄÄÅçΩπÕ–ÅÏÅ¡Ö—•ïπ—ÃÅÙÄÙÅÖ›Ö•–ÅÖ¡§†úΩ¡Ö—•ïπ—Ãú§Ï(ÄÄÄÄÄÅ•òÄ†Ö¡Ö—•ïπ—Ãπ±ïπù—†§ÅÏ(ÄÄÄÄÄÄÄÅâΩë‰π•ππï…!Q50ÄÙÄúÒ—»¯Ò—êÅçΩ±Õ¡Ö∏Ùàÿà˘9ºÅ¡Ö—•ïπ—ÃÅÂï–∏ÅëêÅÑÅ¡Ö—•ïπ–Å—ºÅùï–ÅÕ—Ö…—ïê∏Ω—ê¯Ω—»¯úÏ(ÄÄÄÄÄÄÄÅ…ï—’…∏Ï(ÄÄÄÄÄÅÙ(ÄÄÄÄÄÅâΩë‰π•ππï…!Q50ÄÙÅ¡Ö—•ïπ—ÃπµÖ¿°¡Ö—•ïπ–ÄÙ¯ÅÄÒ—»¯(ÄÄÄÄÄÄÄÄÒ—ê¯ÒÕ—…Ωπú¯ëÌïÕçÖ¡ï!—µ∞°¡Ö—•ïπ–ππÖµî•ÙΩÕ—…Ωπú¯Ω—ê¯(ÄÄÄÄÄÄÄÄÒ—ê¯ëÌïÕçÖ¡ï!—µ∞°¡Ö—•ïπ–πÖùî•ÙΩ—ê¯(ÄÄÄÄÄÄÄÄÒ—ê¯ëÌïÕçÖ¡ï!—µ∞°¡Ö—•ïπ–πµïë•çÖ—•ΩπÃ•ÙΩ—ê¯(ÄÄÄÄÄÄÄÄÒ—ê¯ÒÕ—…Ωπú¯ëÌ¡Ö—•ïπ–πÖë°ï…ïπçïÙîΩÕ—…Ωπú¯Ω—ê¯(ÄÄÄÄÄÄÄÄÒ—ê¯ÒÕ¡Ö∏Åç±ÖÕÃÙâÕ—Ö—’ÃµâÖëùîÄëÌïÕçÖ¡ï!—µ∞°¡Ö—•ïπ–πÕ—Ö—’Ãπ…ï¡±Öçï±∞†úÄú∞Äú¥ú§•Ùà¯ÒÕ¡Ö∏Åç±ÖÕÃÙâëΩ–à¯ΩÕ¡Ö∏¯ëÌïÕçÖ¡ï!—µ∞°¡Ö—•ïπ–πÕ—Ö—’Ã•ÙΩÕ¡Ö∏¯Ω—ê¯(ÄÄÄÄÄÄÄÄÒ—ê¯ÒÑÅ°…ïòÙâ¡…Ωô•±îπ°—µ∞˝•êÙëÌïπçΩëïUI%Ωµ¡Ωπïπ–°¡Ö—•ïπ–π•ê•ÙàÅç±ÖÕÃÙââ—∏Åâ—∏µ¡…•µÖ…‰Åâ—∏µÕ¥à˘Y•ï‹ΩÑ¯Ω—ê¯(ÄÄÄÄÄÄΩ—»˘Ä§π©Ω•∏†úú§Ï(ÄÄÄÄÄÅÖ¡¡±ÂAÖ—•ïπ—•±—ï…Ã†§Ï(ÄÄÄÅÙÅçÖ—ç†Ä°ï……Ω»§ÅÏ(ÄÄÄÄÄÅâΩë‰π•ππï…!Q50ÄÙÅÄÒ—»¯Ò—êÅçΩ±Õ¡Ö∏Ùàÿà¯ëÌïÕçÖ¡ï!—µ∞°ï……Ω»πµïÕÕÖùî•ÙΩ—ê¯Ω—»˘ÄÏ(ÄÄÄÅÙ(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÖ¡¡±ÂAÖ—•ïπ—•±—ï…Ã†§ÅÏ(ÄÄÄÅçΩπÕ–Å≈’ï…‰ÄÙÄ°âÂ%ê†ùÕïÖ…ç°AÖ—•ïπ—Ãú§¸πŸÖ±’îÅÒÄúú§π—Ω1Ω›ï…ÖÕî†§π—…•¥†§Ï(ÄÄÄÅçΩπÕ–ÅÕ—Ö—’ÃÄÙÅâÂ%ê†ùÕ—Ö—’Õ•±—ï»ú§¸πŸÖ±’îÅÒÄúúÏ(ÄÄÄÅëΩç’µïπ–π≈’ï…ÂMï±ïç—Ω…±∞†úç¡Ö—•ïπ—QÖâ±îÅ—âΩë‰Å—»ú§πôΩ…Öç†°…Ω‹ÄÙ¯ÅÏ(ÄÄÄÄÄÅçΩπÕ–ÅπÖµîÄÙÅ…Ω‹π≈’ï…ÂMï±ïç—Ω»†ù—êÈô•…Õ–µç°•±êú§¸π—ï·—Ωπ—ïπ–π—Ω1Ω›ï…ÖÕî†§ÅÒÄúúÏ(ÄÄÄÄÄÅçΩπÕ–Å…Ω›M—Ö—’ÃÄÙÅ…Ω‹π≈’ï…ÂMï±ïç—Ω»†ù—êÈπ—†µç°•±ê†‘§ú§¸π—ï·—Ωπ—ïπ–π—Ω1Ω›ï…ÖÕî†§ÅÒÄúúÏ(ÄÄÄÄÄÅ…Ω‹π°•ëëï∏ÄÙÄÖπÖµîπ•πç±’ëïÃ°≈’ï…‰§ÅÒÄ°Õ—Ö—’ÃÄòòÄÖ…Ω›M—Ö—’Ãπ•πç±’ëïÃ°Õ—Ö—’Ã§§Ï(ÄÄÄÅÙ§Ï(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÕï—’¡AÖ—•ïπ—•±—ï…Ã†§ÅÏ(ÄÄÄÅâÂ%ê†ùÕïÖ…ç°AÖ—•ïπ—Ãú§¸πÖëëŸïπ—1•Õ—ïπï»†ù•π¡’–ú∞ÅÖ¡¡±ÂAÖ—•ïπ—•±—ï…Ã§Ï(ÄÄÄÅâÂ%ê†ùÕ—Ö—’Õ•±—ï»ú§¸πÖëëŸïπ—1•Õ—ïπï»†ùç°Öπùîú∞ÅÖ¡¡±ÂAÖ—•ïπ—•±—ï…Ã§Ï(ÄÅÙ((ÄÅô’πç—•Ω∏ÅÖëë5ïë•çÖ—•Ωππ—…‰†§ÅÏ(ÄÄÄÅçΩπÕ–ÅçΩπ—Ö•πï»ÄÙÅâÂ%ê†ùµïë•çÖ—•ΩπÃµçΩπ—Ö•πï»ú§Ï(ÄÄÄÅ•òÄ†ÖçΩπ—Ö•πï»§Å…ï—’…∏Ï(ÄÄÄÅçΩπÕ–Åïπ—…‰ÄÙÅëΩç’µïπ–πç…ïÖ—ï±ïµïπ–†ùë•ÿú§Ï(ÄÄÄÅïπ—…‰πç±ÖÕÕ9ÖµîÄÙÄùµïë•çÖ—•Ω∏µïπ—…‰úÏ(ÄÄÄÅïπ—…‰π•ππï…!Q50ÄÙÅÄÒë•ÿÅç±ÖÕÃÙâôΩ…¥µù…Ω’¿à¯Ò±Öâï∞˘5ïë•çÖ—•Ω∏Å9ÖµîΩ±Öâï∞¯Ò•π¡’–Å—Â¡îÙâ—ï·–àÅ¡±Öçï°Ω±ëï»Ùâîπú∏Å	±ΩΩêÅA…ïÕÕ’…îÅ5ïë•çÖ—•Ω∏à¯Ωë•ÿ¯(ÄÄÄÄÄÄÒë•ÿÅç±ÖÕÃÙâôΩ…¥µù…Ω’¿à¯Ò±Öâï∞˘ΩÕÖùîΩ±Öâï∞¯Ò•π¡’–Å—Â¡îÙâ—ï·–àÅ¡±Öçï°Ω±ëï»Ùâîπú∏ÄƒÅ—Öâ±ï–à¯Ωë•ÿ¯(ÄÄÄÄÄÄÒë•ÿÅç±ÖÕÃÙâôΩ…¥µù…Ω’¿à¯Ò±Öâï∞˘Q•µîΩ±Öâï∞¯Ò•π¡’–Å—Â¡îÙâ—•µîàÅŸÖ±’îÙà¿‡Ë¿¿à¯Ωë•ÿ¯(ÄÄÄÄÄÄÒâ’——Ω∏Å—Â¡îÙââ’——Ω∏àÅç±ÖÕÃÙââ—∏µ…ïµΩŸîµµïêàÅëÖ—Ñµ…ïµΩŸîµµïê˘IïµΩŸîΩâ’——Ω∏˘ÄÏ(ÄÄÄÉ]¥ˆ⁄$z{-ÆÈ‹j◊ùa-medication-id="${escapeHtml(med.id)}">Record Taken</button><button class="btn btn-outline btn-sm" data-dose-status="missed" data-medication-id="${escapeHtml(med.id)}">Record Missed</button></div></div>`).join('')
+document.addEventListener('DOMContentLoaded', () => {
+  'use strict';
+
+  const page = window.location.pathname.split('/').pop() || 'index.html';
+  const isLoginPage = page === 'index.html';
+  const byId = id => document.getElementById(id);
+
+  async function api(path, options = {}) {
+    const response = await fetch(`/api${path}`, {
+      credentials: 'same-origin',
+      ...options,
+      headers: { ...(options.body ? { 'Content-Type': 'application/json' } : {}), ...(options.headers || {}) }
+    });
+    if (response.status === 204) return null;
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(payload.error || 'Request failed. Please try again.');
+    return payload;
+  }
+
+  const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]);
+
+  function notify(message, type = 'success') {
+    document.querySelector('.notification')?.remove();
+    const element = document.createElement('div');
+    element.className = `notification ${type}`;
+    element.setAttribute('role', 'status');
+    element.textContent = message;
+    document.body.appendChild(element);
+    window.setTimeout(() => element.remove(), 4500);
+  }
+
+  function setButtonBusy(button, busy, text) {
+    if (!button) return;
+    if (busy) {
+      button.dataset.originalText = button.textContent;
+      button.disabled = true;
+      button.textContent = text;
+    } else {
+      button.disabled = false;
+      button.textContent = button.dataset.originalText || text;
+      delete button.dataset.originalText;
+    }
+  }
+
+  function attachLogout(session) {
+    const { user, clinics = [], activeClinicId, activeRole } = session;
+    const sidebar = document.querySelector('.sidebar-user');
+    const info = sidebar?.querySelector('div:last-child');
+    if (!info || info.querySelector('.logout-btn')) return;
+    const name = info.querySelector('.user-name');
+    const role = info.querySelector('.user-role');
+    if (name) name.textContent = user.name;
+    if (role) role.textContent = activeRole ? `${activeRole} ¬∑ ${user.email}` : user.email;
+    const avatar = sidebar.querySelector('.user-avatar');
+    if (avatar) avatar.textContent = user.name.split(/\s+/).map(part => part[0]).join('').slice(0, 2).toUpperCase();
+    if (clinics.length > 1 && !info.querySelector('.clinic-switcher')) {
+      const select = document.createElement('select');
+      select.className = 'clinic-switcher';
+      select.setAttribute('aria-label', 'Active clinic');
+      select.innerHTML = clinics.map(clinic => `<option value="${escapeHtml(clinic.id)}" ${String(clinic.id) === String(activeClinicId) ? 'selected' : ''}>${escapeHtml(clinic.name)}</option>`).join('');
+      select.addEventListener('change', async () => {
+        try {
+          await api('/auth/active-clinic', { method: 'POST', body: JSON.stringify({ clinicId: select.value }) });
+          window.location.reload();
+        } catch (error) { notify(error.message, 'error'); }
+      });
+      info.insertBefore(select, name || info.firstChild);
+    }
+    if (['owner', 'admin'].includes(activeRole) && !document.querySelector('.team-nav-link')) {
+      const nav = document.querySelector('.nav-menu');
+      if (nav) {
+        const link = document.createElement('a');
+        link.className = `nav-item team-nav-link${page === 'team.html' ? ' active' : ''}`;
+        link.href = 'team.html';
+        link.innerHTML = '<i class="fa-solid fa-users-gear"></i><span>Team</span>';
+        nav.appendChild(link);
+      }
+    }
+    const button = document.createElement('button');
+    button.className = 'btn btn-outline btn-sm logout-btn';
+    button.type = 'button';
+    button.textContent = 'Logout';
+    button.addEventListener('click', async () => {
+      try { await api('/auth/logout', { method: 'POST' }); window.location.href = 'index.html'; }
+      catch (error) { notify(error.message, 'error'); }
+    });
+    info.appendChild(button);
+  }
+
+  function setBackendStatus(session) {
+    const title = document.querySelector('.scheduler-title');
+    const subtitle = document.querySelector('.scheduler-sub');
+    if (title) title.innerHTML = '<span class="setup-dot"></span>PostgreSQL connected';
+    if (subtitle) subtitle.textContent = 'Dose scheduler active ¬∑ SMS provider not configured';
+    document.querySelectorAll('.next-check strong').forEach(status => { status.textContent = 'Active'; });
+    const activeClinic = session.clinics.find(clinic => String(clinic.id) === String(session.activeClinicId));
+    const brandSubtitle = document.querySelector('.brand-subtitle');
+    if (activeClinic && brandSubtitle) brandSubtitle.textContent = activeClinic.name;
+  }
+
+  function setupAuthPage() {
+    const loginForm = byId('login-form');
+    const registerForm = byId('register-form');
+    const subtitle = byId('form-subtitle');
+    if (byId('reg-password')) {
+      byId('reg-password').minLength = 12;
+      byId('reg-password').maxLength = 128;
+      byId('reg-password').placeholder = 'At least 12 characters';
+    }
+    const invitationToken = new URLSearchParams(window.location.search).get('invite');
+    if (byId('reg-clinic-name')) byId('reg-clinic-name').required = !invitationToken;
+    if (invitationToken) {
+      registerForm.classList.remove('hidden');
+      loginForm.style.display = 'none';
+      subtitle.textContent = 'Accept Clinic Invitation';
+      byId('clinic-name-group').hidden = true;
+      const notice = document.createElement('p');
+      notice.className = 'page-subtitle';
+      notice.textContent = 'Create an account with the email address that received this invitation, or sign in to accept it.';
+      registerForm.prepend(notice);
+      api(`/clinics/invitation?token=${encodeURIComponent(invitationToken)}`).then(({ invitation }) => {
+        notice.textContent = `Invitation to ${invitation.clinicName} for ${invitation.email} as ${invitation.role}. Use that email address to join.`;
+      }).catch(error => { notice.textContent = error.message; });
+    }
+    byId('show-register')?.addEventListener('click', () => {
+      loginForm.style.display = 'none';
+      registerForm.classList.remove('hidden');
+      subtitle.textContent = invitationToken ? 'Accept Clinic Invitation' : 'Create Clinic Account';
+    });
+    byId('show-login')?.addEventListener('click', () => {
+      registerForm.classList.add('hidden');
+      loginForm.style.display = 'flex';
+      subtitle.textContent = 'Admin Login';
+    });
+
+    const submitAuth = form => async event => {
+      event.preventDefault();
+      const register = form.id === 'register-form';
+      const button = form.querySelector('[type="submit"]');
+      const email = form.querySelector(register ? '#reg-email' : '#login-email').value.trim();
+      const password = form.querySelector(register ? '#reg-password' : '#login-password').value;
+      const body = { email, password };
+      if (register) {
+        body.name = byId('reg-name').value.trim();
+        body.clinicName = byId('reg-clinic-name').value.trim();
+        if (invitationToken) body.invitationToken = invitationToken;
+      }
+      setButtonBusy(button, true, register ? 'Creating account...' : 'Signing in...');
+      try {
+        await api(`/auth/${register ? 'register' : 'login'}`, { method: 'POST', body: JSON.stringify(body) });
+        if (!register && invitationToken) {
+          await api('/clinics/invitations/accept', { method: 'POST', body: JSON.stringify({ token: invitationToken }) });
+        }
+        window.location.href = 'dashboard.html';
+      } catch (error) {
+        notify(error.message, 'error');
+        setButtonBusy(button, false);
+      }
+    };
+    loginForm?.addEventListener('submit', submitAuth(loginForm));
+    registerForm?.addEventListener('submit', submitAuth(registerForm));
+    api('/auth/me').then(async () => {
+      if (invitationToken) await api('/clinics/invitations/accept', { method: 'POST', body: JSON.stringify({ token: invitationToken }) });
+      window.location.href = 'dashboard.html';
+    }).catch(error => {
+      if (invitationToken && error.message !== 'Please sign in to continue.') notify(error.message, 'error');
+    });
+  }
+
+  async function loadPatients() {
+    const body = document.querySelector('#patientTable tbody');
+    if (!body) return;
+    try {
+      const { patients } = await api('/patients');
+      if (!patients.length) {
+        body.innerHTML = '<tr><td colspan="6">No patients yet. Add a patient to get started.</td></tr>';
+        return;
+      }
+      body.innerHTML = patients.map(patient => `<tr>
+        <td><strong>${escapeHtml(patient.name)}</strong></td>
+        <td>${escapeHtml(patient.age)}</td>
+        <td>${escapeHtml(patient.medications)}</td>
+        <td><strong>${patient.adherence}%</strong></td>
+        <td><span class="status-badge ${escapeHtml(patient.status.replaceAll(' ', '-'))}"><span class="dot"></span>${escapeHtml(patient.status)}</span></td>
+        <td><a href="profile.html?id=${encodeURIComponent(patient.id)}" class="btn btn-primary btn-sm">View</a></td>
+      </tr>`).join('');
+      applyPatientFilters();
+    } catch (error) {
+      body.innerHTML = `<tr><td colspan="6">${escapeHtml(error.message)}</td></tr>`;
+    }
+  }
+
+  function applyPatientFilters() {
+    const query = (byId('searchPatients')?.value || '').toLowerCase().trim();
+    const status = byId('statusFilter')?.value || '';
+    document.querySelectorAll('#patientTable tbody tr').forEach(row => {
+      const name = row.querySelector('td:first-child')?.textContent.toLowerCase() || '';
+      const rowStatus = row.querySelector('td:nth-child(5)')?.textContent.toLowerCase() || '';
+      row.hidden = !name.includes(query) || (status && !rowStatus.includes(status));
+    });
+  }
+
+  function setupPatientFilters() {
+    byId('searchPatients')?.addEventListener('input', applyPatientFilters);
+    byId('statusFilter')?.addEventListener('change', applyPatientFilters);
+  }
+
+  function addMedicationEntry(medication) {
+    const container = byId('medications-container');
+    if (!container) return;
+    const entry = document.createElement('div');
+    entry.className = 'medication-entry';
+    if (medication?.id != null) entry.dataset.medicationId = medication.id;
+    entry.innerHTML = `<div class="form-group"><label>Medication Name</label><input type="text" required data-medication-name placeholder="e.g. Blood Pressure Medication"></div>
+      <div class="form-group"><label>Dosage</label><input type="text" required data-medication-dosage placeholder="e.g. 1 tablet"></div>
+      <div class="medication-times"><label>Daily dose times</label><div class="dose-times-list"><div class="dose-time-input"><input type="time" value="08:00" required data-dose-time aria-label="Dose time"><button type="button" data-remove-dose-time disabled aria-label="Remove dose time">&times;</button></div></div><button type="button" class="add-dose-time-btn" data-add-dose-time>Add a dose time</button></div>
+      <button type="button" class="btn-remove-med" data-remove-med>Remove</button>`;
+    entry.querySelector('[data-medication-name]').value = medication?.name || '';
+    entry.querySelector('[data-medication-dosage]').value = medication?.dosage || '';
+    const times = medication?.times?.length ? medication.times : [{ time: '08:00' }];
+    const timeList = entry.querySelector('.dose-times-list');
+    timeList.querySelector('[data-dose-time]').value = times[0].time || '08:00';
+    for (const time of times.slice(1)) {
+      const timeEntry = document.createElement('div');
+      timeEntry.className = 'dose-time-input';
+      timeEntry.innerHTML = '<input type="time" required data-dose-time aria-label="Dose time"><button type="button" data-remove-dose-time aria-label="Remove dose time">&times;</button>';
+      timeEntry.querySelector('[data-dose-time]').value = time.time;
+      timeList.appendChild(timeEntry);
+    }
+    entry.querySelectorAll('[data-remove-dose-time]').forEach(button => { button.disabled = timeList.children.length === 1; });
+    container.appendChild(entry);
+  }
+
+  async function setupAddPatient(activeRole) {
+    const editId = new URLSearchParams(window.location.search).get('editId');
+    const form = byId('patientForm');
+    const container = byId('medications-container');
+    const cancelButton = byId('cancelPatientForm');
+    const title = document.querySelector('.page-title');
+    const subtitle = document.querySelector('.page-subtitle');
+    const submitButton = form?.querySelector('button[type="submit"]');
+
+    if (editId) {
+      if (!/^\d+$/.test(editId) || !['owner', 'admin'].includes(activeRole)) {
+        notify('Only clinic owners and admins can edit patient records.', 'error');
+        return window.location.href = 'patients.html';
+      }
+      if (title) title.textContent = 'Edit Patient';
+      if (subtitle) subtitle.textContent = 'Update patient details, caregiver contacts, and daily medication times.';
+      if (cancelButton) cancelButton.textContent = 'Cancel';
+      if (submitButton) submitButton.textContent = 'Save Changes';
+      try {
+        const { patient } = await api(`/patients/${encodeURIComponent(editId)}`);
+        byId('fullName').value = patient.name;
+        byId('age').value = patient.age;
+        byId('phone').value = patient.phone;
+        byId('language').value = patient.language;
+        const primary = patient.caregivers.find(caregiver => caregiver.primary);
+        const backup = patient.caregivers.find(caregiver => caregiver.relationship === 'Backup caregiver');
+        if (primary) {
+          byId('caregiverName').value = primary.name;
+          byId('caregiverPhone').value = primary.phone || '';
+          byId('caregiverRelation').value = primary.relationship;
+        }
+        if (backup) byId('backupCaregiver').value = backup.name;
+        container.innerHTML = '';
+        patient.medications.forEach(medication => addMedicationEntry(medication));
+      } catch (error) {
+        notify(error.message, 'error');
+        return window.location.href = 'patients.html';
+      }
+    }
+
+    byId('addMedicationBtn')?.addEventListener('click', addMedicationEntry);
+    byId('medications-container')?.addEventListener('click', event => {
+      const addTimeButton = event.target.closest('[data-add-dose-time]');
+      if (addTimeButton) {
+        const entry = addTimeButton.closest('.medication-entry');
+        const list = entry.querySelector('.dose-times-list');
+        if (list.children.length >= 8) return notify('A medication can have up to eight daily dose times.', 'error');
+        const timeEntry = document.createElement('div');
+        timeEntry.className = 'dose-time-input';
+        timeEntry.innerHTML = '<input type="time" required data-dose-time aria-label="Dose time"><button type="button" data-remove-dose-time aria-label="Remove dose time">&times;</button>';
+        list.appendChild(timeEntry);
+        entry.querySelectorAll('[data-remove-dose-time]').forEach(button => { button.disabled = list.children.length === 1; });
+        return;
+      }
+      const removeTimeButton = event.target.closest('[data-remove-dose-time]');
+      if (removeTimeButton) {
+        const entry = removeTimeButton.closest('.medication-entry');
+        const list = entry.querySelector('.dose-times-list');
+        if (list.children.length <= 1) return notify('Keep at least one daily dose time.', 'error');
+        removeTimeButton.closest('.dose-time-input').remove();
+        entry.querySelectorAll('[data-remove-dose-time]').forEach(button => { button.disabled = list.children.length === 1; });
+        return;
+      }
+      if (!event.target.closest('[data-remove-med]')) return;
+      const entries = document.querySelectorAll('.medication-entry');
+      if (entries.length <= 1) return notify('At least one medication is required.', 'error');
+      event.target.closest('.medication-entry').remove();
+    });
+
+    cancelButton?.addEventListener('click', () => {
+      if (editId) return window.location.href = `profile.html?id=${encodeURIComponent(editId)}`;
+      form.reset();
+      container.innerHTML = '';
+      addMedicationEntry();
+    });
+
+    form?.addEventListener('submit', async event => {
+      event.preventDefault();
+      const medications = [...document.querySelectorAll('.medication-entry')].map(entry => {
+        return {
+          id: entry.dataset.medicationId || undefined,
+          name: entry.querySelector('[data-medication-name]')?.value.trim() || '',
+          dosage: entry.querySelector('[data-medication-dosage]')?.value.trim() || '',
+          times: [...entry.querySelectorAll('[data-dose-time]')].map(input => input.value).filter(Boolean)
+        };
+      }).filter(med => med.name && med.dosage);
+      if (medications.some(med => new Set(med.times).size !== med.times.length)) {
+        return notify('Each daily dose time must be different.', 'error');
+      }
+      const body = {
+        fullName: byId('fullName').value.trim(), age: byId('age').value,
+        phone: byId('phone').value.trim(), language: byId('language').value,
+        caregiverName: byId('caregiverName').value.trim(),
+        caregiverPhone: byId('caregiverPhone').value.trim(),
+        caregiverRelation: byId('caregiverRelation').value,
+        backupCaregiver: byId('backupCaregiver').value.trim(), medications
+      };
+      const button = form.querySelector('button[type="submit"]');
+      setButtonBusy(button, true, 'Saving...');
+      try {
+        await api(editId ? `/patients/${encodeURIComponent(editId)}` : '/patients', {
+          method: editId ? 'PUT' : 'POST', body: JSON.stringify(body)
+        });
+        notify(editId ? 'Patient details updated.' : 'Patient registered successfully.');
+        window.location.href = editId ? `profile.html?id=${encodeURIComponent(editId)}` : 'patients.html';
+      } catch (error) {
+        notify(error.message, 'error');
+        setButtonBusy(button, false);
+      }
+    });
+  }
+
+  async function loadProfile(activeRole) {
+    const id = new URLSearchParams(window.location.search).get('id');
+    const container = document.querySelector('.profile-content');
+    if (!id || !container) return window.location.href = 'patients.html';
+    try {
+      const { patient } = await api(`/patients/${encodeURIComponent(id)}`);
+      const editLink = byId('edit-patient-link');
+      if (editLink && ['owner', 'admin'].includes(activeRole)) {
+        editLink.href = `add-patient.html?editId=${encodeURIComponent(patient.id)}`;
+        editLink.hidden = false;
+      }
+      const initials = patient.name.split(/\s+/).map(part => part[0]).join('').slice(0, 2).toUpperCase();
+      document.querySelector('.profile-avatar').textContent = initials;
+      document.querySelector('.profile-info h2').textContent = patient.name;
+      document.querySelector('.profile-details').innerHTML = `<span>Age: ${escapeHtml(patient.age)}</span>
+        <span>Phone: ${escapeHtml(patient.phone)}</span><span>Primary Caregiver: ${escapeHtml(patient.caregivers.find(c => c.primary)?.name || 'Not assigned')}</span>`;
+      document.querySelector('.adherence-number').textContent = `${patient.adherence}%`;
+      const badge = document.querySelector('.adherence-card .status-badge');
+      const status = patient.dose_count === 0 ? 'No History' : patient.adherence >= 80 ? 'On Track' : patient.adherence >= 50 ? 'Needs Follow-up' : 'High Risk';
+      badge.className = `status-badge ${status.toLowerCase().replaceAll(' ', '-')}`;
+      badge.innerHTML = `<span class="dot"></span>${status}`;
+      document.querySelector('#tab-medications').innerHTML = patient.medications.length
+        ? patient.medications.map(med => `<div class="medication-item"><div class="med-info"><span class="med-icon">M</span><div><div class="med-name">${escapeHtml(med.name)}</div><div class="med-time">${escapeHtml(med.dosage)} ¬∑ ${med.times.length} daily dose time(s)</div></div></div><div class="dose-actions">${med.times.map(slot => `<div class="dose-slot"><strong>${escapeHtml(slot.time)}</strong><button class="btn btn-success btn-sm" data-dose-status="taken" data-medication-id="${escapeHtml(med.id)}" data-schedule-time-id="${escapeHtml(slot.id)}">Record Taken</button><button class="btn btn-outline btn-sm" data-dose-status="missed" data-medication-id="${escapeHtml(med.id)}" data-schedule-time-id="${escapeHtml(slot.id)}">Record Missed</button></div>`).join('')}</div></div>`).join('')
         : '<div class="empty-state">No medications are recorded.</div>';
       document.querySelector('#tab-medications').onclick = async event => {
         const button = event.target.closest('[data-dose-status]');
         if (!button) return;
-        const [hours, minutes] = patient.medications.find(med => String(med.id) === button.dataset.medicationId).time.split(':').map(Number);
-        const scheduledFor = new Date();
-        scheduledFor.setHours(hours, minutes, 0, 0);
         setButtonBusy(button, true, 'Saving...');
         try {
           await api(`/patients/${encodeURIComponent(patient.id)}/dose-events`, {
             method: 'POST',
-            body: JSON.stringify({ medicationId: button.dataset.medicationId, status: button.dataset.doseStatus, scheduledFor: scheduledFor.toISOString() })
+            body: JSON.stringify({ medicationId: button.dataset.medicationId, scheduleTimeId: button.dataset.scheduleTimeId, status: button.dataset.doseStatus })
           });
           notify(button.dataset.doseStatus === 'taken' ? 'Dose recorded as taken.' : 'Missed dose recorded; follow-up alert created.', button.dataset.doseStatus === 'taken' ? 'success' : 'error');
           loadProfile();
@@ -19,7 +384,7 @@ Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌÛm=NãZñã≠¶Îeäw¨’ëΩç’µïπ–πÖëëŸïπ—1•Õ—ïπï»†ù=5Ωπ—
       };
       const { events } = await api(`/patients/${encodeURIComponent(patient.id)}/dose-events`);
       document.querySelector('#tab-history').innerHTML = events.length
-        ? `<div class="dose-history">${events.map(dose => `<div class="history-day ${dose.status === 'taken' ? 'success' : 'danger'}">${new Date(dose.scheduledFor).toLocaleString()}<br><span class="history-check">${escapeHtml(dose.medicationName)} ¬∑ ${escapeHtml(dose.status)}</span></div>`).join('')}</div>`
+        ? `<div class="dose-history">${events.map(dose => `<div class="history-day ${dose.status === 'taken' ? 'success' : 'danger'}">${escapeHtml(dose.scheduledLocal || new Date(dose.scheduledFor).toLocaleString())}<br><span class="history-check">${escapeHtml(dose.medicationName)} ¬∑ ${escapeHtml(dose.status)}</span></div>`).join('')}</div>`
         : '<p class="history-text">Dose history will appear here after a reminder has been recorded.</p>';
       document.querySelector('#tab-caregivers').innerHTML = `<div class="caregiver-grid">${patient.caregivers.map(caregiver => `<div class="caregiver-card"><div class="caregiver-icon">${escapeHtml(caregiver.name[0] || '?')}</div><div class="caregiver-name">${escapeHtml(caregiver.name)}</div><div class="caregiver-role">${escapeHtml(caregiver.relationship)}</div><div class="caregiver-phone">Phone: ${escapeHtml(caregiver.phone || 'Not provided')}</div></div>`).join('')}</div>`;
       const alertBanner = document.querySelector('.alert-banner-text');
@@ -40,7 +405,7 @@ Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌÛm=NãZñã≠¶Îeäw¨’ëΩç’µïπ–πÖëëŸïπ—1•Õ—ïπï»†ù=5Ωπ—
       const panel = document.querySelector('.schedule-panel .empty-panel');
       if (panel) panel.innerHTML = schedule.length ? schedule.map(item => `<div class="schedule-item"><div><strong>${escapeHtml(item.patient_name)}</strong><span class="schedule-med-count">${escapeHtml(item.medication_name)} ¬∑ ${escapeHtml(item.dosage)}</span></div><span>${escapeHtml(item.scheduled_time)}</span></div>`).join('') : '<div class="empty-schedule"><i class="fa-regular fa-calendar"></i><p>No medication schedules recorded.</p></div>';
       const activityPanel = document.querySelector('.activity-panel');
-      if (activityPanel) activityPanel.innerHTML = `<h2>Recent Activity</h2>${activity.length ? `<div class="activity-list">${activity.map(item => `<div class="activity-item ${item.status === 'taken' ? 'success' : 'warning'}"><span>${escapeHtml(item.patient_name)} ¬∑ ${escapeHtml(item.medication_name)}: ${escapeHtml(item.status)}</span><span class="activity-time">${new Date(item.scheduled_for).toLocaleString()}</span></div>`).join('')}</div>` : '<p class="no-activity">No dose activity has been recorded.</p>'}`;
+      if (activityPanel) activityPanel.innerHTML = `<h2>Recent Activity</h2>${activity.length ? `<div class="activity-list">${activity.map(item => `<div class="activity-item ${item.status === 'taken' ? 'success' : 'warning'}"><span>${escapeHtml(item.patient_name)} ¬∑ ${escapeHtml(item.medication_name)}: ${escapeHtml(item.status)}</span><span class="activity-time">${escapeHtml(item.scheduled_local)}</span></div>`).join('')}</div>` : '<p class="no-activity">No dose activity has been recorded.</p>'}`;
       const chip = document.querySelector('.date-chip');
       if (chip) chip.textContent = new Date().toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
     } catch (error) { notify(error.message, 'error'); }
@@ -49,9 +414,46 @@ Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌÛm=NãZñã≠¶Îeäw¨’ëΩç’µïπ–πÖëëŸïπ—1•Õ—ïπï»†ù=5Ωπ—
   async function loadAlerts() {
     const container = document.querySelector('.alerts-container');
     if (!container) return;
+
+    const tabs = [...document.querySelectorAll('.alert-tab[data-alert-filter]')];
+    const render = alerts => {
+      const filter = document.querySelector('.alert-tab.active')?.dataset.alertFilter || 'all';
+      const visibleAlerts = alerts.filter(alert => filter === 'all' || alert.status === filter);
+      if (!visibleAlerts.length) {
+        const message = filter === 'open' ? 'No unresolved alerts.' : filter === 'resolved' ? 'No resolved alerts yet.' : 'Follow-up alerts will appear when missed doses are recorded.';
+        container.innerHTML = `<div class="alerts-empty"><div class="empty-bell"><i class="fa-solid fa-bell"></i></div><h2>No alerts</h2><p>${escapeHtml(message)}</p></div>`;
+        return;
+      }
+
+      container.innerHTML = visibleAlerts.map(alert => `<div class="alert-item ${alert.status === 'open' ? 'priority-high' : 'resolved'}"><div class="alert-content"><strong>${escapeHtml(alert.patientName)}</strong><span class="alert-detail">${escapeHtml(alert.message)}</span></div><div class="alert-actions"><span class="status-badge">${escapeHtml(alert.status)}</span>${alert.status === 'open' ? `<button class="alert-resolve-btn" type="button" data-resolve-alert="${escapeHtml(alert.id)}">Mark resolved</button>` : ''}</div></div>`).join('');
+    };
+
+    if (!container.dataset.alertActionsBound) {
+      tabs.forEach(tab => tab.addEventListener('click', () => {
+        tabs.forEach(item => item.classList.toggle('active', item === tab));
+        loadAlerts();
+      }));
+      container.addEventListener('click', async event => {
+        const button = event.target.closest('[data-resolve-alert]');
+        if (!button) return;
+        button.disabled = true;
+        button.textContent = 'Saving‚Ä¶';
+        try {
+          await api(`/alerts/${encodeURIComponent(button.dataset.resolveAlert)}/resolve`, { method: 'PATCH' });
+          notify('Alert marked resolved.');
+          await loadAlerts();
+        } catch (error) {
+          notify(error.message, 'error');
+          button.disabled = false;
+          button.textContent = 'Mark resolved';
+        }
+      });
+      container.dataset.alertActionsBound = 'true';
+    }
+
     try {
       const { alerts } = await api('/alerts');
-      container.innerHTML = alerts.length ? alerts.map(alert => `<div class="alert-item ${alert.status === 'open' ? 'priority-high' : ''}"><div class="alert-content"><strong>${escapeHtml(alert.patientName)}</strong><span class="alert-detail">${escapeHtml(alert.message)}</span></div><div class="alert-actions"><span class="status-badge">${escapeHtml(alert.status)}</span></div></div>`).join('') : '<div class="alerts-empty"><div class="empty-bell"><i class="fa-solid fa-bell"></i></div><h2>No alerts</h2><p>Follow-up alerts will appear when missed doses are recorded.</p></div>';
+      render(alerts);
     } catch (error) { container.innerHTML = `<div class="alerts-empty">${escapeHtml(error.message)}</div>`; }
   }
 
@@ -69,22 +471,45 @@ Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌÛm=NãZñã≠¶Îeäw¨’ëΩç’µïπ–πÖëëŸïπ—1•Õ—ïπï»†ù=5Ωπ—
     const invitesBody = document.querySelector('#team-invitations-table tbody');
     if (!membersBody || !invitesBody) return;
     const form = byId('invite-form');
+    const reminderSettingsCard = byId('clinic-reminder-settings-card');
+    const reminderSettingsForm = byId('clinic-reminder-settings-form');
     if (!['owner', 'admin'].includes(activeRole)) {
       membersBody.innerHTML = '<tr><td colspan="4">Only clinic owners and admins can view team management.</td></tr>';
       invitesBody.innerHTML = '<tr><td colspan="3">You do not have permission to view invitations.</td></tr>';
       if (form) form.hidden = true;
+      if (reminderSettingsCard) reminderSettingsCard.hidden = true;
       return;
     }
     try {
-      const [{ members }, { invitations }] = await Promise.all([api('/clinics/members'), api('/clinics/invitations')]);
+      const [{ members }, { invitations }, { settings }] = await Promise.all([
+        api('/clinics/members'), api('/clinics/invitations'), api('/clinics/settings')
+      ]);
       membersBody.innerHTML = members.length ? members.map(member => `<tr><td>${escapeHtml(member.name)}</td><td>${escapeHtml(member.email)}</td><td>${escapeHtml(member.role)}</td><td>${new Date(member.joinedAt).toLocaleDateString()}</td></tr>`).join('') : '<tr><td colspan="4">No members are listed.</td></tr>';
       invitesBody.innerHTML = invitations.length ? invitations.map(invite => `<tr><td>${escapeHtml(invite.email)}</td><td>${escapeHtml(invite.role)}</td><td>${new Date(invite.expiresAt).toLocaleString()}</td></tr>`).join('') : '<tr><td colspan="3">No pending invitations.</td></tr>';
+      byId('clinic-time-zone').value = settings.timeZone;
+      byId('missed-dose-grace').value = settings.missedDoseGraceMinutes;
     } catch (error) {
       membersBody.innerHTML = `<tr><td colspan="4">${escapeHtml(error.message)}</td></tr>`;
       invitesBody.innerHTML = `<tr><td colspan="3">${escapeHtml(error.message)}</td></tr>`;
       if (form) form.hidden = true;
       return;
     }
+    reminderSettingsForm?.addEventListener('submit', async event => {
+      event.preventDefault();
+      const button = reminderSettingsForm.querySelector('[type="submit"]');
+      setButtonBusy(button, true, 'Saving...');
+      try {
+        await api('/clinics/settings', {
+          method: 'PATCH',
+          body: JSON.stringify({
+            timeZone: byId('clinic-time-zone').value.trim(),
+            missedDoseGraceMinutes: Number(byId('missed-dose-grace').value)
+          })
+        });
+        notify('Dose follow-up settings saved.');
+      } catch (error) { notify(error.message, 'error'); }
+      finally { setButtonBusy(button, false); }
+    });
     const roleSelect = byId('invite-role');
     if (activeRole === 'admin' && roleSelect) roleSelect.querySelector('option[value="admin"]')?.remove();
     form?.addEventListener('submit', async event => {
@@ -120,8 +545,8 @@ Y™Áäx-ÆÈ‹j◊ù¢Îi∫⁄+äßj[hëÈ‹¢ÈÌÛm=NãZñã≠¶Îeäw¨’ëΩç’µïπ–πÖëëŸïπ—1•Õ—ïπï»†ù=5Ωπ—
     attachLogout(session);
     setBackendStatus(session);
     if (page === 'patients.html') { setupPatientFilters(); loadPatients(); }
-    if (page === 'add-patient.html') setupAddPatient();
-    if (page === 'profile.html') loadProfile();
+    if (page === 'add-patient.html') setupAddPatient(session.activeRole);
+    if (page === 'profile.html') loadProfile(session.activeRole);
     if (page === 'dashboard.html') loadDashboard();
     if (page === 'alerts.html') loadAlerts();
     if (page === 'sms-log.html') loadSmsLogs();
