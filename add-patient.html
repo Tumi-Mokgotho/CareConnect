@@ -78,15 +78,18 @@
           <div class="medication-entry">
             <div class="form-group">
               <label>Medication Name</label>
-              <input type="text" placeholder="e.g. Blood Pressure Medication">
+              <input type="text" required data-medication-name placeholder="e.g. Blood Pressure Medication">
             </div>
             <div class="form-group">
               <label>Dosage</label>
-              <input type="text" placeholder="e.g. 1 tablet">
+              <input type="text" required data-medication-dosage placeholder="e.g. 1 tablet">
             </div>
-            <div class="form-group">
-              <label>Time</label>
-              <input type="time" value="08:00">
+            <div class="medication-times">
+              <label>Daily dose times</label>
+              <div class="dose-times-list">
+                <div class="dose-time-input"><input type="time" value="08:00" required data-dose-time aria-label="Dose time"><button type="button" data-remove-dose-time disabled aria-label="Remove dose time">&times;</button></div>
+              </div>
+              <button type="button" class="add-dose-time-btn" data-add-dose-time>Add a dose time</button>
             </div>
             <button type="button" class="btn-remove-med" data-remove-med>Remove</button>
           </div>
@@ -122,25 +125,8 @@
           </div>
         </div>
 
-        <hr class="section-divider">
-
-        <div class="sms-preview-section">
-          <h3 class="section-title">SMS Preview</h3>
-          <div class="sms-preview">
-            <div class="sms-header">
-              <span class="sms-sender">CareConnect</span>
-              <span>9:41</span>
-            </div>
-            <div class="sms-body">
-              <span id="smsLanguageLabel">Sawubona</span> <span id="smsNamePreview">[Name]</span>. Please take your <span class="highlight">[medication]</span> now.<br>
-              Reply <strong>1</strong> to confirm.
-            </div>
-            <div class="sms-time" id="smsTimePreview">08:00 AM</div>
-          </div>
-        </div>
-
         <div class="form-actions">
-          <button type="reset" class="btn btn-outline">Clear Form</button>
+          <button type="button" id="cancelPatientForm" class="btn btn-outline">Clear Form</button>
           <button type="submit" class="btn btn-primary">Save Patient</button>
         </div>
       </form>

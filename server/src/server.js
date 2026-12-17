@@ -11,6 +11,7 @@ const connectPgSimple = require('connect-pg-simple');
 const { rateLimit } = require('express-rate-limit');
 const helmet = require('helmet');
 const pool = require('./db/pool');
+const { startDoseScheduler } = require('./services/dose-scheduler');
 
 const app = express();
 const PgSession = connectPgSimple(session);
@@ -86,8 +87,10 @@ app.use((error, req, res, next) => {
 
 const port = Number(process.env.PORT) || 3000;
 const server = app.listen(port, () => console.log(`CareConnect is listening on port ${port}.`));
+const stopDoseScheduler = startDoseScheduler();
 
 async function shutdown() {
+  stopDoseScheduler();
   server.close(async () => {
     await pool.end();
     process.exit(0);

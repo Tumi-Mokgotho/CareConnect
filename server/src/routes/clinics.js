@@ -20,6 +20,35 @@ router.get('/invitation', async (req, res, next) => {
 
 router.use(requireAuth);
 
+router.get('/settings', requireClinicRole('owner', 'admin'), async (req, res, next) => {
+  try {
+    const result = await pool.query(`SELECT time_zone AS "timeZone",
+        missed_dose_grace_minutes AS "missedDoseGraceMinutes"
+      FROM clinics WHERE id = $1`, [req.clinic.id]);
+    if (!result.rowCount) return res.status(404).json({ error: 'Clinic not found.' });
+    res.json({ settings: result.rows[0] });
+  } catch (error) { next(error); }
+});
+
+router.patch('/settings', requireClinicRole('owner', 'admin'), async (req, res, next) => {
+  const timeZone = typeof req.body?.timeZone === 'string' ? req.body.timeZone.trim() : '';
+  const graceMinutes = Number(req.body?.missedDoseGraceMinutes);
+  if (!timeZone || timeZone.length > 100 || !Number.isInteger(graceMinutes) || graceMinutes < 5 || graceMinutes > 180) {
+    return res.status(400).json({ error: 'Enter a valid time zone and a grace period from 5 to 180 minutes.' });
+  }
+
+  try {
+    const zone = await pool.query('SELECT 1 FROM pg_timezone_names WHERE name = $1', [timeZone]);
+    if (!zone.rowCount) return res.status(400).json({ error: 'Enter a recognized IANA time zone, such as Africa/Johannesburg.' });
+    const result = await pool.query(`UPDATE clinics SET time_zone = $1, missed_dose_grace_minutes = $2
+      WHERE id = $3
+      RETURNING time_zone AS "timeZone", missed_dose_grace_minutes AS "missedDoseGraceMinutes"`,
+    [timeZone, graceMinutes, req.clinic.id]);
+    if (!result.rowCount) return res.status(404).json({ error: 'Clinic not found.' });
+    res.json({ settings: result.rows[0] });
+  } catch (error) { next(error); }
+});
+
 router.get('/members', requireClinicRole('owner', 'admin'), async (req, res, next) => {
   try {
     const result = await pool.query(`SELECT u.id, u.name, u.email, cm.role, cm.joined_at AS "joinedAt"

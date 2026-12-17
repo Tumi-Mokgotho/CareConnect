@@ -10,8 +10,23 @@ CREATE TABLE IF NOT EXISTS clinics (
   id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   name TEXT NOT NULL CHECK (length(trim(name)) BETWEEN 1 AND 160),
   created_by_user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE RESTRICT,
+  time_zone TEXT NOT NULL DEFAULT 'Africa/Johannesburg',
+  missed_dose_grace_minutes SMALLINT NOT NULL DEFAULT 30
+    CONSTRAINT clinics_missed_dose_grace_minutes_check CHECK (missed_dose_grace_minutes BETWEEN 5 AND 180),
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+ALTER TABLE clinics ADD COLUMN IF NOT EXISTS time_zone TEXT NOT NULL DEFAULT 'Africa/Johannesburg';
+ALTER TABLE clinics ADD COLUMN IF NOT EXISTS missed_dose_grace_minutes SMALLINT NOT NULL DEFAULT 30;
+DO $$
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM pg_constraint
+    WHERE conrelid = 'clinics'::regclass AND conname = 'clinics_missed_dose_grace_minutes_check'
+  ) THEN
+    ALTER TABLE clinics ADD CONSTRAINT clinics_missed_dose_grace_minutes_check
+      CHECK (missed_dose_grace_minutes BETWEEN 5 AND 180);
+  END IF;
+END $$;
 CREATE INDEX IF NOT EXISTS clinics_creator_idx ON clinics(created_by_user_id);
 
 CREATE TABLE IF NOT EXISTS clinic_memberships (
@@ -83,6 +98,20 @@ CREATE TABLE IF NOT EXISTS medications (
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS medications_patient_idx ON medications(patient_id, active);
+
+CREATE TABLE IF NOT EXISTS medication_schedule_times (
+  id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  medication_id BIGINT NOT NULL REFERENCES medications(id) ON DELETE CASCADE,
+  scheduled_time TIME NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+  UNIQUE (medication_id, scheduled_time)
+);
+CREATE INDEX IF NOT EXISTS medication_schedule_times_medication_idx
+  ON medication_schedule_times(medication_id, scheduled_time);
+
+INSERT INTO medication_schedule_times (medication_id, scheduled_time)
+SELECT m.id, m.scheduled_time FROM medications m
+ON CONFLICT (medication_id, scheduled_time) DO NOTHING;
 
 CREATE TABLE IF NOT EXISTS dose_events (
   id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,

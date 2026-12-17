@@ -15,4 +15,20 @@ router.get('/', async (req, res, next) => {
   } catch (error) { next(error); }
 });
 
+router.patch('/:id/resolve', async (req, res, next) => {
+  if (!/^\d+$/.test(String(req.params.id))) {
+    return res.status(400).json({ error: 'Invalid alert ID.' });
+  }
+
+  try {
+    const result = await pool.query(`UPDATE alerts a
+      SET status = 'resolved', resolved_at = now()
+      FROM patients p
+      WHERE a.patient_id = p.id AND a.id = $1 AND p.clinic_id = $2 AND a.status = 'open'
+      RETURNING a.id, a.status, a.resolved_at AS "resolvedAt"`, [req.params.id, req.clinic.id]);
+    if (!result.rowCount) return res.status(404).json({ error: 'Open alert not found.' });
+    res.json({ alert: result.rows[0] });
+  } catch (error) { next(error); }
+});
+
 module.exports = router;
