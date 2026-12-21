@@ -47,3 +47,7 @@ For a hosted PostgreSQL provider that requires TLS, set `PGSSL=true` and configu
 SMS delivery and reminder SMS are not configured. The scheduler currently creates in-app missed-dose events and alerts; connecting a messaging provider is needed to send patient or caregiver SMS. Password recovery, member removal and role changes, email delivery/verification, subscription billing, and production deployment still need implementation.
 
 Invitations are not emailed yet, and email ownership is not verified. An owner or admin creates a one-time link in the Team page and should share it through a trusted channel with the intended person. Configure `APP_BASE_URL` when deploying so invitation links use the public HTTPS address.
+
+## Project handoff
+
+For the project purpose, end-to-end workflow, current implementation status, and remaining work, see [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md).
